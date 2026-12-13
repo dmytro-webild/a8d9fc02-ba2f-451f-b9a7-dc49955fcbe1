@@ -372,7 +372,7 @@ export const PROJECTS: Project[] = [
       "Bodrumi i poshtëm mban lagështi natyrore për vjetrimin e verës në fuçi lisi, ndërsa pavilion i sipërm prej xhami ofron hapësirë shijimi me pamje nga rrafshi i Dukagjinit.",
       "Çdo detaj nderon thjeshtësinë bujqësore, qetësinë nëntokësore dhe hijen."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/closeup-shot-edge-modern-architecture_181624-2022.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797193505286-2kv9goo4.jpg",
     heroImageAlt: "Closeup shot of the edge of a modern architecture",
     gallery: [
       {
