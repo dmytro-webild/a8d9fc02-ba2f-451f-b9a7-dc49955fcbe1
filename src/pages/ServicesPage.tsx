@@ -59,7 +59,7 @@ export default function ServicesPage() {
     {
       id: "objects",
       num: "03",
-      titleEn: "Bespoke Furniture & Spatial Objects",
+      titleEn: "Bespoke residential architecture",
       titleSq: "Mobilje me Porosi & Objekte Hapësinore",
       subtitleEn: "Limited Monolithic Editions Sculptered from Kosovo Basalt & Bronze",
       subtitleSq: "Seri të Limituara të Skulpturuara nga Gur Bazalti & Bronz",
