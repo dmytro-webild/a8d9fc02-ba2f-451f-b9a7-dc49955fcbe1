@@ -406,9 +406,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "Natural textures,coastal serenity and uninterrupted sea views",
     summarySq: "Një rezidencë me arkitekturë minimaliste monolitike mbi pyllin me pishta në kufi të Parkut të Gërmisë.",
     descriptionEn: [
-      "Positioned directly at the boundary of Germia Park in Prishtina, the Monolith Villa was designed around three ancient pine trees on the site.",
-      "The upper cantilevered volume extends 8 meters over the terrain, offering floating views into the forest canopy. Interior spaces are finished in washed gray clay plaster, brushed steel, and recessed linear warmth.",
-      "A serene central atrium garden allows rain and winter snowfall to drop silently into the heart of the home."
+      "The concept draws inspiration from the Mediterranean landscape, embracing simplicity, natural materials and a seamless connection between interior and exterior. Warm wood finishes, travertine-inspired surfaces and earthy tones create a calm and inviting atmosphere. Large openings frame the panoramic sea views, allowing natural light and the surrounding landscape to become integral elements of the interior experience.",
+      "",
+      ""
     ],
     descriptionSq: [
       "E pozicionuar pranë kufirit të Parkut të Gërmisë në Prishtinë, Monolith Villa u projektua rreth tre pishtave të vjetra në lokacion.",
