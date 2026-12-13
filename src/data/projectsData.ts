@@ -129,7 +129,7 @@ export const PROJECTS: Project[] = [
       "Një seri panelesh rrëshqitëse në lartësi të plotë prej bronzi të patinuar mundësojnë transformimin e hapësirës nga zona private e banimit në një salon ekspozues arti.",
       "Paleta e materialeve është strikt monokromatike: dysheme mikro-sementi në tone grafiti, mure me suva gëlqereje, pajisje alumini të errët dhe tekstile liri."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/3d-render-room-interior-with-blank-canvas-wall_1048-6283.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797171535224-c20u0zdt.jpg",
     heroImageAlt: "3d render of a room interior with blank canvas on wall",
     gallery: [
       {
