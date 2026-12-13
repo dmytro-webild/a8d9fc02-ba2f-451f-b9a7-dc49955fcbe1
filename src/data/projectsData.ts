@@ -329,8 +329,8 @@ export const PROJECTS: Project[] = [
       "Koleksioni përfshin Tryezën e Ulët prej Bazalti (e skulpturuar nga një bllok masiv guri), Karren me Dru me Teksturë dhe Ndriçuesin nga Bronzi.",
       "Objektet theksojnë peshën, ngrohtësinë taktile dhe proporcionet gjeometrike që ankorohen në hapësirë."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/grilled-champignons-wooden-board-grey-surface_114579-85756.jpg",
-    heroImageAlt: "Grilled champignons on wooden board over grey surface",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797176204684-iwt3jb9p.jpg",
+    heroImageAlt: "The Marble Residence architectural furniture design",
     gallery: [
       {
         src: "https://img.b2bpic.net/free-photo/hammocks-umbrellas_1203-409.jpg",
