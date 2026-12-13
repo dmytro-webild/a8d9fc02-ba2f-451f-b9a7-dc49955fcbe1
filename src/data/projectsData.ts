@@ -74,7 +74,7 @@ export const PROJECTS: Project[] = [
         aspect: "wide"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/cozy-cabin-fireplace-winter_23-2151976294.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170774592-s76b6u0d.jpg",
         alt: "Cozy cabin fireplace in winter",
         captionEn: "Central hearth with raw concrete and warm timber joinery",
         captionSq: "Oxhaku qendror me beton të ekspozuar dhe drurë të ngrohtë",
