@@ -123,7 +123,7 @@ export default function ContactPage() {
             {/* Atelier Image Preview */}
             <div className="aspect-[16/10] overflow-hidden border border-white/10 bg-[#121110]">
               <Media
-                src="https://img.b2bpic.net/free-photo/serious-busy-woman-working-laptop-office-interior-copyspace_1163-4328.jpg"
+                src="https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797196531620-oltghf1g.jpg"
                 alt="Architectural studio working workspace interior"
                 className="w-full h-full object-cover filter contrast-[1.02]"
               />
