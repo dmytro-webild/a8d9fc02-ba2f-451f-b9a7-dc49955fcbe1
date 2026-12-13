@@ -36,8 +36,8 @@ const ContactGlassForm = ({
   successText = "Thank you. A maker will reply within two days.",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  imageSrc = "https://images.pexels.com/photos/13865606/pexels-photo-13865606.jpeg?auto=compress&w=1200",
-  imageAlt = "A calm white gallery interior",
+  imageSrc = "https://img.b2bpic.net/free-photo/brainstorming-with-coworkers-office_329181-9625.jpg",
+  imageAlt = "Brainstorming with coworkers at the office",
   ariaLabel,
   className,
 }: ContactGlassFormProps) => {
