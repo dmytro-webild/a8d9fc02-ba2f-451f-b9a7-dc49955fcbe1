@@ -14,8 +14,8 @@ const CONTACT_DETAILS = {
   phone: "",
   address: {
     name: "DISENO STUDIO",
-    street: "Rruga Luan Haradinaj 45",
-    city: "10000 hannover, germany",
+    street: "Rruga C",
+    city: "10000 Prishtine,Kosovo",
   },
   hours: {
     en: "Mon - Fri: 09:00 - 18:00 CET",
@@ -55,11 +55,11 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-10 border-b lg:border-b-0 lg:border-r border-white/10 pb-12 lg:pb-0 lg:pr-12">
             <div className="space-y-3">
               <h2 className="font-serif text-3xl font-light text-foreground">
-                {t("Prishtina Atelier", "Atelier në Prishtinë")}
+                {t("", "Atelier në Prishtinë")}
               </h2>
               <p className="font-sans text-xs text-muted-foreground leading-relaxed">
                 {t(
-                  "Located in central Prishtina, our studio houses our design team and material library.",
+                  "",
                   "Në qendër të Prishtinës, studioja jonë mban ekipën e projektimit dhe bibliotekën e materialeve."
                 )}
               </p>
@@ -72,7 +72,7 @@ export default function ContactPage() {
                 <Mail className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("Email Address", "Adresa e E-mail-it")}
+                    {t("disenostudioks@gmail.com", "Adresa e E-mail-it")}
                   </span>
                   <a
                     href={`mailto:${CONTACT_DETAILS.email}`}
@@ -88,7 +88,7 @@ export default function ContactPage() {
                 <Phone className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("Telephone", "Telefoni")}
+                    {t("00 383 46 111 180", "Telefoni")}
                   </span>
                   <a
                     href={`tel:${CONTACT_DETAILS.phone.replace(/\s+/g, "")}`}
