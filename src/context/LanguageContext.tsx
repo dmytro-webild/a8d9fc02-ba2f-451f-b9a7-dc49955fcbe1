@@ -1,33 +1,20 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect } from "react";
 import { LanguageContext, type Language } from "./language-context-object";
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Language>(() => {
-    if (typeof window !== "undefined") {
-      const saved = localStorage.getItem("diseno_lang") as Language;
-      if (saved === "en" || saved === "sq") return saved;
-    }
-    return "en";
-  });
+  const lang: Language = "en";
 
-  const setLang = (newLang: Language) => {
-    setLangState(newLang);
-    if (typeof window !== "undefined") {
-      localStorage.setItem("diseno_lang", newLang);
-    }
-  };
+  const setLang = () => {};
+  const toggleLang = () => {};
 
-  const toggleLang = () => {
-    setLang(lang === "en" ? "sq" : "en");
-  };
-
-  const t = (en: string, sq: string) => (lang === "sq" ? sq : en);
+  const t = (en: string) => en;
 
   useEffect(() => {
     if (typeof document !== "undefined") {
-      document.documentElement.lang = lang;
+      document.documentElement.lang = "en";
+      localStorage.setItem("diseno_lang", "en");
     }
-  }, [lang]);
+  }, []);
 
   return (
     <LanguageContext.Provider value={{ lang, setLang, toggleLang, t }}>

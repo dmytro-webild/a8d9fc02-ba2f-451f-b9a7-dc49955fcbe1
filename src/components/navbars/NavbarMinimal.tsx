@@ -1,14 +1,13 @@
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useLanguage } from "@/context/useLanguage";
-import { Globe } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
 
 const EXPO_OUT = [0.19, 1, 0.22, 1] as const;
 
 export default function NavbarMinimal() {
-  const { lang, toggleLang, t } = useLanguage();
+  const { t } = useLanguage();
   const location = useLocation();
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
@@ -89,23 +88,8 @@ export default function NavbarMinimal() {
             })}
           </div>
 
-          {/* Language Switcher & Menu Pill Trigger */}
+          {/* Menu Pill Trigger */}
           <div className="flex items-center space-x-4">
-            <button
-              onClick={toggleLang}
-              className="flex items-center space-x-1.5 text-[10px] font-mono tracking-[0.18em] uppercase px-3 py-1.5 border border-white/15 hover:border-white/40 transition-colors text-muted-foreground hover:text-foreground"
-              title="Switch Language / Ndërro Gjuhën"
-            >
-              <Globe className="w-3 h-3" />
-              <span className={lang === "en" ? "text-foreground font-semibold" : ""}>
-                EN
-              </span>
-              <span className="text-white/30">/</span>
-              <span className={lang === "sq" ? "text-foreground font-semibold" : ""}>
-                AL
-              </span>
-            </button>
-
             {/* Menu Pill Button */}
             <button
               type="button"

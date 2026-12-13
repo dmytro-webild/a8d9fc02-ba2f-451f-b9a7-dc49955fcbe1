@@ -9,7 +9,7 @@ import BlurReveal from "@/components/kit/BlurReveal";
 type CategoryFilter = "all";
 
 export default function ProjectsPage() {
-  const { t, lang } = useLanguage();
+  const { t } = useLanguage();
   const [activeCategory, setActiveCategory] = useState<CategoryFilter>("all");
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
@@ -102,8 +102,8 @@ export default function ProjectsPage() {
           /* GRID VIEW */
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {filteredProjects.map((project, idx) => {
-              const categoryLabel = lang === "sq" ? project.categoryLabelSq : project.categoryLabelEn;
-              const location = lang === "sq" ? project.locationSq : project.locationEn;
+              const categoryLabel = project.categoryLabelEn;
+              const location = project.locationEn;
               return (
                 <BlurReveal key={project.id} delay={idx * 0.1}>
                   <div
@@ -131,7 +131,7 @@ export default function ProjectsPage() {
                         <ArrowRight className="w-4 h-4 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-muted-foreground" />
                       </h3>
                       <p className="font-serif text-xs italic text-muted-foreground line-clamp-2">
-                        {lang === "sq" ? project.summarySq : project.summaryEn}
+                        {project.summaryEn}
                       </p>
                     </div>
                   </div>
@@ -152,8 +152,8 @@ export default function ProjectsPage() {
 
             {/* Rows */}
             {filteredProjects.map((project) => {
-              const categoryLabel = lang === "sq" ? project.categoryLabelSq : project.categoryLabelEn;
-              const location = lang === "sq" ? project.locationSq : project.locationEn;
+              const categoryLabel = project.categoryLabelEn;
+              const location = project.locationEn;
               return (
                 <div
                   key={project.id}

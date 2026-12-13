@@ -11,7 +11,7 @@ interface ProjectModalProps {
 }
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
-  const { lang, t } = useLanguage();
+  const { t } = useLanguage();
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -29,10 +29,10 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
   if (!project) return null;
 
-  const categoryLabel = lang === "sq" ? project.categoryLabelSq : project.categoryLabelEn;
-  const location = lang === "sq" ? project.locationSq : project.locationEn;
-  const client = lang === "sq" ? project.clientSq : project.clientEn;
-  const descriptions = lang === "sq" ? project.descriptionSq : project.descriptionEn;
+  const categoryLabel = project.categoryLabelEn;
+  const location = project.locationEn;
+  const client = project.clientEn;
+  const descriptions = project.descriptionEn;
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/95 backdrop-blur-xl overflow-y-auto animate-fadeIn">
@@ -77,7 +77,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             {project.title}
           </h2>
           <p className="font-serif text-xl italic text-muted-foreground max-w-3xl leading-relaxed">
-            {lang === "sq" ? project.summarySq : project.summaryEn}
+            {project.summaryEn}
           </p>
         </div>
 
@@ -150,10 +150,10 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                   {project.specs.map((spec, idx) => (
                     <div key={idx} className="space-y-0.5">
                       <span className="text-[10px] font-sans uppercase tracking-widest text-muted-foreground block">
-                        {lang === "sq" ? spec.labelSq : spec.labelEn}
+                        {spec.labelEn}
                       </span>
                       <span className="text-xs font-sans text-foreground">
-                        {lang === "sq" ? spec.valueSq : spec.valueEn}
+                        {spec.valueEn}
                       </span>
                     </div>
                   ))}
@@ -191,9 +191,9 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                       className="w-full h-auto object-cover max-h-[80vh]"
                     />
                   </div>
-                  {(img.captionEn || img.captionSq) && (
+                  {img.captionEn && (
                     <figcaption className="text-xs font-sans tracking-[0.15em] uppercase text-muted-foreground font-light italic">
-                      {lang === "sq" ? img.captionSq : img.captionEn}
+                      {img.captionEn}
                     </figcaption>
                   )}
                 </figure>

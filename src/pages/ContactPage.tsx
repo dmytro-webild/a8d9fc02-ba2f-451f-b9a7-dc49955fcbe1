@@ -15,12 +15,9 @@ const CONTACT_DETAILS = {
   address: {
     name: "DISENO STUDIO",
     street: "Rruga C",
-    city: "10000 Prishtine,Kosovo",
+    city: "10000 Prishtine, Kosovo",
   },
-  hours: {
-    en: "Mon - Fri: 09:00 - 18:00 CET",
-    sq: "Hën - Pre: 09:00 - 18:00 CET",
-  },
+  hours: "Mon - Fri: 09:00 - 18:00 CET",
 };
 
 export default function ContactPage() {
@@ -55,13 +52,10 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-10 border-b lg:border-b-0 lg:border-r border-white/10 pb-12 lg:pb-0 lg:pr-12">
             <div className="space-y-3">
               <h2 className="font-serif text-3xl font-light text-foreground">
-                {t("", "Atelier në Prishtinë")}
+                Prishtina Atelier
               </h2>
               <p className="font-sans text-xs text-muted-foreground leading-relaxed">
-                {t(
-                  "",
-                  "Në qendër të Prishtinës, studioja jonë mban ekipën e projektimit dhe bibliotekën e materialeve."
-                )}
+                Located in central Prishtina, our studio houses the design team and physical material library.
               </p>
             </div>
 
@@ -72,7 +66,7 @@ export default function ContactPage() {
                 <Mail className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("disenostudioks@gmail.com", "Adresa e E-mail-it")}
+                    Email Address
                   </span>
                   <a
                     href={`mailto:${CONTACT_DETAILS.email}`}
@@ -88,7 +82,7 @@ export default function ContactPage() {
                 <Phone className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("00 383 46 111 180", "Telefoni")}
+                    Phone Number
                   </span>
                   <a
                     href={`tel:${CONTACT_DETAILS.phone.replace(/\s+/g, "")}`}
@@ -104,7 +98,7 @@ export default function ContactPage() {
                 <MapPin className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("Office Address", "Adresa e Zyrës")}
+                    Office Address
                   </span>
                   <p className="font-sans text-xs text-foreground font-medium">{CONTACT_DETAILS.address.name}</p>
                   <p className="font-sans text-xs text-muted-foreground">{CONTACT_DETAILS.address.street}</p>
@@ -117,10 +111,10 @@ export default function ContactPage() {
                 <Clock className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    {t("Hours", "Orari")}
+                    Hours
                   </span>
                   <p className="font-sans text-xs text-muted-foreground">
-                    {t(CONTACT_DETAILS.hours.en, CONTACT_DETAILS.hours.sq)}
+                    {CONTACT_DETAILS.hours}
                   </p>
                 </div>
               </div>
