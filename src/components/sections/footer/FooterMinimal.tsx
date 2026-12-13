@@ -33,8 +33,6 @@ export default function FooterMinimal() {
   const navLinks = [
     { href: "/", labelEn: "Home", labelSq: "Kreu" },
     { href: "/projects", labelEn: "Projects", labelSq: "Projektet" },
-    { href: "/studio", labelEn: "Studio", labelSq: "Studio" },
-    { href: "/services", labelEn: "Services", labelSq: "Shërbimet" },
     { href: "/contact", labelEn: "Contact", labelSq: "Kontakt" },
   ];
 

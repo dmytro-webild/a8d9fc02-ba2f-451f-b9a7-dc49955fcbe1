@@ -3,6 +3,26 @@ import { useSiteForm } from "@/components/kit/submitForm";
 import Media from "@/components/kit/Media";
 import { MapPin, Mail, Phone, Clock, Send, CheckCircle, AlertCircle } from "lucide-react";
 
+/**
+ * ─────────────────────────────────────────────────────────────────────────────
+ * EDITABLE CONTACT DETAILS
+ * Easily add and edit your email address, office address, phone number, and hours below:
+ * ─────────────────────────────────────────────────────────────────────────────
+ */
+const CONTACT_DETAILS = {
+  email: "",
+  phone: "",
+  address: {
+    name: "DISENO STUDIO",
+    street: "Rruga Luan Haradinaj 45",
+    city: "10000 Prishtina, Kosovo",
+  },
+  hours: {
+    en: "Mon - Fri: 09:00 - 18:00 CET",
+    sq: "Hën - Pre: 09:00 - 18:00 CET",
+  },
+};
+
 export default function ContactPage() {
   const { t } = useLanguage();
   const form = useSiteForm();
@@ -11,7 +31,7 @@ export default function ContactPage() {
     <div className="pb-[var(--section-space)] space-y-16">
       {/* Page Header */}
       <section className="w-[var(--container)] mx-auto space-y-6 pt-8 border-b border-white/10 pb-12">
-        <div className="flex items-center space-x-3 text-xs font-sans tracking-[0.25em] uppercase text-muted-foreground">
+        <div className="flex items-center space-x-3 text-xs font-mono tracking-[0.25em] uppercase text-muted-foreground">
           <span className="w-8 h-[1px] bg-foreground/40" />
           <span>DISENO STUDIO • CONTACT</span>
         </div>
@@ -20,64 +40,88 @@ export default function ContactPage() {
           {t("Initiate Dialogue", "Nisni Dialogun")}
         </h1>
 
-        <p className="font-serif text-xl md:text-2xl italic text-muted-foreground max-w-3xl leading-relaxed">
+        <p className="font-serif text-xl md:text-2xl italic text-muted-foreground max-w-3xl leading-relaxed font-light">
           {t(
             "We invite inquiries for new architectural commissions, spatial interior transformations, and monograph press dialogue.",
-            "Ftojmë kërkesa për projekte të reja arkitekonike, transformime interieri dhe bashkëpunime."
+            "Ftojmë kërkesa për projekte të reja arkitekturike, transformime interieri dhe bashkëpunime."
           )}
         </p>
       </section>
 
-      {/* Main Grid: Details + Contact Form */}
+      {/* Main Contact Grid */}
       <section className="w-[var(--container)] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          {/* Left Column: Atelier Address & Contact Meta */}
+          {/* Left Column: Direct Contact Info & Atelier */}
           <div className="lg:col-span-5 space-y-10 border-b lg:border-b-0 lg:border-r border-white/10 pb-12 lg:pb-0 lg:pr-12">
-            <div className="space-y-4">
+            <div className="space-y-3">
               <h2 className="font-serif text-3xl font-light text-foreground">
                 {t("Prishtina Atelier", "Atelier në Prishtinë")}
               </h2>
-              <p className="font-sans text-xs text-muted-foreground leading-relaxed uppercase tracking-wider">
+              <p className="font-sans text-xs text-muted-foreground leading-relaxed">
                 {t(
-                  "Located in central Prishtina, our studio houses our draughting team and material library.",
+                  "Located in central Prishtina, our studio houses our design team and material library.",
                   "Në qendër të Prishtinës, studioja jonë mban ekipën e projektimit dhe bibliotekën e materialeve."
                 )}
               </p>
             </div>
 
-            <div className="space-y-6 text-xs font-sans tracking-[0.15em] uppercase text-foreground">
-              <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
-                <MapPin className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
-                <div className="space-y-1">
-                  <span className="text-muted-foreground text-[10px] block">{t("Address", "Adresa")}</span>
-                  <p>DISENO STUDIO</p>
-                  <p>Rruga Luan Haradinaj 45</p>
-                  <p>10000 Prishtina, Kosovo</p>
-                </div>
-              </div>
-
+            {/* Easily editable details displayed in clean rows */}
+            <div className="space-y-6 font-mono text-xs text-foreground">
+              {/* Email Address */}
               <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
                 <Mail className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <span className="text-muted-foreground text-[10px] block">{t("Direct Email", "E-mail Direkt")}</span>
-                  <p className="text-foreground font-medium"></p>
-                  <p className="text-muted-foreground font-normal"></p>
+                  <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
+                    {t("Email Address", "Adresa e E-mail-it")}
+                  </span>
+                  <a
+                    href={`mailto:${CONTACT_DETAILS.email}`}
+                    className="font-sans text-sm text-foreground hover:text-muted-foreground transition-colors font-medium block"
+                  >
+                    {CONTACT_DETAILS.email}
+                  </a>
                 </div>
               </div>
 
+              {/* Phone Number */}
               <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
                 <Phone className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <span className="text-muted-foreground text-[10px] block">{t("Telephone", "Telefoni")}</span>
-                  <p className="text-foreground font-medium"></p>
+                  <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
+                    {t("Telephone", "Telefoni")}
+                  </span>
+                  <a
+                    href={`tel:${CONTACT_DETAILS.phone.replace(/\s+/g, "")}`}
+                    className="font-sans text-sm text-foreground hover:text-muted-foreground transition-colors font-medium block"
+                  >
+                    {CONTACT_DETAILS.phone}
+                  </a>
                 </div>
               </div>
 
+              {/* Office Address */}
+              <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
+                <MapPin className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
+                <div className="space-y-1">
+                  <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
+                    {t("Office Address", "Adresa e Zyrës")}
+                  </span>
+                  <p className="font-sans text-xs text-foreground font-medium">{CONTACT_DETAILS.address.name}</p>
+                  <p className="font-sans text-xs text-muted-foreground">{CONTACT_DETAILS.address.street}</p>
+                  <p className="font-sans text-xs text-muted-foreground">{CONTACT_DETAILS.address.city}</p>
+                </div>
+              </div>
+
+              {/* Office Hours */}
               <div className="flex items-start space-x-4">
                 <Clock className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
-                  <span className="text-muted-foreground text-[10px] block">{t("Hours", "Orari")}</span>
-                  <p>{t("Mon - Fri: 09:00 - 18:00 CET", "Hën - Pre: 09:00 - 18:00 CET")}</p>
+                  <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
+                    {t("Hours", "Orari")}
+                  </span>
+                  <p className="font-sans text-xs text-muted-foreground">
+                    {t(CONTACT_DETAILS.hours.en, CONTACT_DETAILS.hours.sq)}
+                  </p>
                 </div>
               </div>
             </div>
@@ -86,16 +130,16 @@ export default function ContactPage() {
             <div className="aspect-[16/10] overflow-hidden border border-white/10 bg-[#121110]">
               <Media
                 src="https://img.b2bpic.net/free-photo/serious-busy-woman-working-laptop-office-interior-copyspace_1163-4328.jpg"
-                alt="Serious busy woman working on laptop in office interior, copyspace"
+                alt="Architectural studio working workspace interior"
                 className="w-full h-full object-cover filter contrast-[1.02]"
               />
             </div>
           </div>
 
-          {/* Right Column: Site Form (useSiteForm) */}
+          {/* Right Column: Clean & Minimal Form */}
           <div className="lg:col-span-7 space-y-8">
             <div className="space-y-2 border-b border-white/10 pb-4">
-              <span className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground font-semibold">
+              <span className="text-xs font-mono tracking-[0.2em] uppercase text-muted-foreground font-semibold block">
                 {t("Consultation Request", "Kërkesë për Konsultim")}
               </span>
               <h2 className="font-serif text-3xl md:text-4xl font-light text-foreground">
@@ -109,7 +153,7 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* Full Name */}
                 <div className="space-y-2">
-                  <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                  <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                     {t("Full Name *", "Emri & Mbiemri *")}
                   </label>
                   <input
@@ -123,7 +167,7 @@ export default function ContactPage() {
 
                 {/* Email Address */}
                 <div className="space-y-2">
-                  <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                  <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                     {t("Email Address *", "Adresa e E-mail-it *")}
                   </label>
                   <input
@@ -139,7 +183,7 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* Phone */}
                 <div className="space-y-2">
-                  <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                  <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                     {t("Phone Number", "Numri i Telefonit")}
                   </label>
                   <input
@@ -152,38 +196,38 @@ export default function ContactPage() {
 
                 {/* Discipline */}
                 <div className="space-y-2">
-                  <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                  <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                     {t("Project Type", "Lloji i Projektit")}
                   </label>
                   <select
                     name="project_type"
                     className="w-full bg-[#121110] border border-white/15 px-4 py-3 text-xs font-sans text-foreground focus:outline-none focus:border-foreground transition-colors"
                   >
-                    <option value="commercial Architecture">{t("commercial Architecture", "Arkitekturë Banim")}</option>
-                    <option value="interior Architecture">{t("interior Architecture", "Arkitekturë Komerciale")}</option>
+                    <option value="Residential Architecture">{t("Residential Architecture", "Arkitekturë Banim")}</option>
+                    <option value="Commercial Architecture">{t("Commercial Architecture", "Arkitekturë Komerciale")}</option>
                     <option value="Interior Architecture">{t("Interior Architecture", "Arkitekturë Interieri")}</option>
-                    <option value="Furniture & Object Commission">{t("residential architecture", "Mobilje & Objekte")}</option>
-                    <option value="Restoration">{t("Heritage Restoration", "Restaurim Trashëgimie")}</option>
+                    <option value="Furniture & Object Commission">{t("Furniture & Object Commission", "Mobilje & Objekte")}</option>
+                    <option value="Heritage Restoration">{t("Heritage Restoration", "Restaurim Trashëgimie")}</option>
                   </select>
                 </div>
               </div>
 
               {/* Location & Estimated Area */}
               <div className="space-y-2">
-                <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                   {t("Project Location & Estimated Area (m²)", "Lokacioni i Projektit & Sipërfaqja (m²)")}
                 </label>
                 <input
                   type="text"
                   name="location_area"
-                  placeholder={t("e.g. Rugova Valley, 600 m²", "sh.m. Lugina e Rugovës, 600 m²")}
+                  placeholder={t("e.g. Prishtina, 350 m²", "sh.m. Prishtinë, 350 m²")}
                   className="w-full bg-[#121110] border border-white/15 px-4 py-3 text-xs font-sans text-foreground placeholder-white/20 focus:outline-none focus:border-foreground transition-colors"
                 />
               </div>
 
-              {/* Details & Vision */}
+              {/* Message */}
               <div className="space-y-2">
-                <label className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground block">
+                <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
                   {t("Architectural Vision & Timeline *", "Vizioni Arkitektonik & Afati *")}
                 </label>
                 <textarea
@@ -191,7 +235,7 @@ export default function ContactPage() {
                   required
                   rows={5}
                   placeholder={t(
-                    "Describe your site topography, functional requirements, and desired architectural timeline...",
+                    "Describe your site topography, functional requirements, and desired timeline...",
                     "Përshkruani terrenin, kërkesat tuaja dhe afatin e dëshiruar..."
                   )}
                   className="w-full bg-[#121110] border border-white/15 px-4 py-3 text-xs font-sans text-foreground placeholder-white/20 focus:outline-none focus:border-foreground transition-colors resize-y"
@@ -201,12 +245,12 @@ export default function ContactPage() {
               {/* Submit Button & Status Feedbacks */}
               <div className="pt-2">
                 {form.sent ? (
-                  <div className="p-4 border border-emerald-500/30 bg-emerald-500/10 text-emerald-300 text-xs font-sans tracking-wider uppercase flex items-center space-x-3">
+                  <div className="p-4 border border-emerald-500/30 bg-emerald-500/10 text-emerald-300 text-xs font-mono tracking-wider uppercase flex items-center space-x-3">
                     <CheckCircle className="w-5 h-5 shrink-0" />
                     <span>
                       {t(
-                        "Thank you. Your architectural inquiry has been logged. Our Prishtina atelier will reply within two business days.",
-                        "Ju faleminderit. Kërkesa juaj është regjistruar. Atelier i ynë në Prishtinë do t'ju përgjigjet brenda dy ditëve."
+                        "Thank you. Your inquiry has been transmitted successfully.",
+                        "Ju faleminderit. Kërkesa juaj është dërguar me sukses."
                       )}
                     </span>
                   </div>
@@ -222,9 +266,9 @@ export default function ContactPage() {
                 )}
 
                 {form.failed && (
-                  <div className="mt-4 p-4 border border-rose-500/30 bg-rose-500/10 text-rose-300 text-xs font-sans tracking-wider uppercase flex items-center space-x-3">
+                  <div className="mt-4 p-4 border border-rose-500/30 bg-rose-500/10 text-rose-300 text-xs font-mono tracking-wider uppercase flex items-center space-x-3">
                     <AlertCircle className="w-5 h-5 shrink-0" />
-                    <span>{t("Not sent, please try again or email us directly.", "Dërgimi dështoi, ju lutem provoni përsëri apo na shkruani direct.")}</span>
+                    <span>{t("Not sent, please try again or email us directly.", "Dërgimi dështoi, ju lutem provoni përsëri apo na shkruani direkt.")}</span>
                   </div>
                 )}
               </div>
