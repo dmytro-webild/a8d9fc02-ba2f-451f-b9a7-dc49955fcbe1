@@ -120,9 +120,7 @@ export const PROJECTS: Project[] = [
     summaryEn: "A warm,contemporary interior combining travertine textures,natural wood,soft upholstery and sculptural lighting.",
     summarySq: "Një penthouse urban sereni në qendër të Prishtinës që përcakton esencializmin hapësinor përmes suvasë me dorë dhe detajeve prej bronzi.",
     descriptionEn: [
-      "Located on the upper stories of a brutalist-era residential complex in central Prishtina, this 320-square-meter penthouse was entirely stripped to its core structure to create an unencumbered gallery-like refuge.",
-      "A series of full-height sliding wall planes crafted from patinated dark bronze allow the layout to transform fluidly between private residential quarters and an open exhibition salon for contemporary Kosovar art.",
-      "The material palette is strictly monochromatic: micro-cement flooring in graphite tones, lime-plastered walls, brushed dark aluminum fixtures, and linen textiles."
+      "The design is rooted in warm minimalism, emphasizing the relationship between natural materials, soft textures and refined proportions.A neutral color palette creates a sense of calm, while wood finishes, travertine surfaces and dark accents introduce depth and contrast. The central multifunctional partition defines the living and dining areas while maintaining an open and connected atmosphere.Carefully selected furniture, organic forms and layered lighting bring character and intimacy to the interior. Bespoke cabinetry and integrated details reinforce both functionality and visual harmony.The concept reflects a timeless approach to interior design, where comfort, materiality and understated sophistication shape the everyday living experience."
     ],
     descriptionSq: [
       "Me lokacion në katet e sipërme të një kompleksi rezidencial me arkitekturë brutaliste në qendër të Prishtinës, ky penthouse prej 320 metrash katrorë u zhvesh tërësisht te struktura për të krijuar një strehë me karakter galerie.",

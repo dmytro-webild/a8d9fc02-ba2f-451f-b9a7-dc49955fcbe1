@@ -168,7 +168,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               {t("Design Concept", "Koncepti i Dizajnit")}
             </h3>
             <div className="space-y-6 text-foreground font-serif text-lg md:text-xl leading-relaxed font-light">
-              {descriptions.map((paragraph, index) => (
+              {descriptions.filter(Boolean).map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>

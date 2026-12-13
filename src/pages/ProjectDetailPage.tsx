@@ -163,7 +163,7 @@ export default function ProjectDetailPage() {
               {t("Architectural Philosophy & Concept", "Filozofia Arkitektonike & Koncepti")}
             </h3>
             <div className="space-y-6 text-foreground font-serif text-xl md:text-2xl leading-relaxed font-light">
-              {descriptions.map((paragraph, idx) => (
+              {descriptions.filter(Boolean).map((paragraph, idx) => (
                 <p key={idx}>{paragraph}</p>
               ))}
             </div>
