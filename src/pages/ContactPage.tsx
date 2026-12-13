@@ -77,12 +77,12 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Phone Number */}
+              {/* 00 383 46 111 180 */}
               <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
                 <Phone className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    Phone Number
+                    00 383 46 111 180
                   </span>
                   <a
                     href={`tel:${CONTACT_DETAILS.phone.replace(/\s+/g, "")}`}
