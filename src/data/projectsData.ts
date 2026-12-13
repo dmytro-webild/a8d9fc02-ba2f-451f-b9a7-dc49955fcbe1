@@ -227,9 +227,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "A contemporary pharmacy interior defined by fluid geometries,sculptural ceilings,muted earthy tones and distinctive mosaic flooring.",
     summarySq: "Një strehë dimërore me drurë të djegur dhe beton të ekspozuar me pamje nga kreshtat e Maleve të Sharrit.",
     descriptionEn: [
-      "Situated high in the alpine landscape of Brezovica, this residence sits discreetly against snowy slopes. The exterior clad in char-treated Yakisugi larch wood develops a weather-resistant protective skin that harmonizes with mountain bark.",
-      "The internal atmosphere focuses on tactile warmth: low-slung linen furniture, dark volcanic basalt stone fireplaces, and floor-to-ceiling triple glazed walls looking out towards white pine forests.",
-      "Spatial transitions are understated and quiet, allowing natural mountain light to define morning and evening hours."
+      "The concept challenges the traditional clinical appearance of pharmacies, introducing a softer, more human-centered approach to healthcare environments.Curved architectural elements, rhythmic arches and cylindrical display structures establish a continuous visual language throughout the interior. A palette of muted mauve, warm whites and textured finishes creates an atmosphere of calm and approachability.The sculptural ceiling integrates repetitive geometric forms with ambient lighting, while organic mosaic flooring naturally guides movement throughout the space. Custom shelving and rounded service counters balance product visibility with functionality and spatial fluidity.The design transforms an everyday commercial environment into a distinctive spatial experience, where architectural identity, customer comfort and operational efficiency coexist.",
+      "",
+      ""
     ],
     descriptionSq: [
       "E pozicionuar në lartësitë alpine të Brezovicës, kjo rezidencë qëndron me diskrecion pranë shpatit të mbuluar me borë. Eksterieri me drurë larix të djegur zhvillon një mbrojtje natyrore që harmonizohet me natyrën.",
