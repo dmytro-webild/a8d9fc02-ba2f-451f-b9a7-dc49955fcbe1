@@ -131,7 +131,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "3d render of a room interior with blank canvas on wall",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/3d-rendering-dining-room-kitchen-with-luxury-decor_105762-2056.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797172116339-yr3ttyi0.jpg",
         alt: "3d rendering dining room and kitchen with luxury decor",
         captionEn: "Exhibition lounge with custom low seating and travertine block table",
         captionSq: "Sallon ekspozimi me ulëse të ulëta dhe tryezë prej travertini",
