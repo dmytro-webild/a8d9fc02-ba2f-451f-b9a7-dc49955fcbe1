@@ -81,7 +81,7 @@ export const PROJECTS: Project[] = [
         aspect: "landscape"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/ocean-view-bedroom_23-2151945698.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170815631-df3yywob.jpg",
         alt: "Ocean view bedroom",
         captionEn: "Master bedroom overlooking pine forests",
         captionSq: "Doma kryesore e gjumit me pamje nga pyjet e pishtave",
