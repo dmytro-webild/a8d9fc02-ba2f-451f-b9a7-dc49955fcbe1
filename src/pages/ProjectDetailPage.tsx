@@ -134,27 +134,6 @@ export default function ProjectDetailPage() {
                 </div>
               </div>
             </div>
-
-            {/* Technical Specifications */}
-            {project.specs.length > 0 && (
-              <div className="pt-6 space-y-4 border-t border-white/10">
-                <h4 className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground font-semibold">
-                  {t("Technical Specifications", "Specifikimet Teknike")}
-                </h4>
-                <div className="space-y-4">
-                  {project.specs.map((spec, idx) => (
-                    <div key={idx} className="space-y-1">
-                      <span className="text-[10px] font-sans uppercase tracking-widest text-muted-foreground block">
-                        {spec.labelEn}
-                      </span>
-                      <span className="text-xs font-sans text-foreground">
-                        {spec.valueEn}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
 
           {/* Narrative Concept */}
