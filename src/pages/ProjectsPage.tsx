@@ -6,7 +6,7 @@ import Media from "@/components/kit/Media";
 import { Grid, List as ListIcon, ArrowRight, Filter } from "lucide-react";
 import BlurReveal from "@/components/kit/BlurReveal";
 
-type CategoryFilter = "all" | "residential" | "commercial" | "interior" | "product" | "restoration";
+type CategoryFilter = "all";
 
 export default function ProjectsPage() {
   const { t, lang } = useLanguage();
@@ -16,11 +16,6 @@ export default function ProjectsPage() {
 
   const categories: { id: CategoryFilter; labelEn: string; labelSq: string }[] = [
     { id: "all", labelEn: "All Works", labelSq: "Të Gjitha" },
-    { id: "residential", labelEn: "Residential", labelSq: "Banim" },
-    { id: "commercial", labelEn: "Commercial", labelSq: "Komerciale" },
-    { id: "interior", labelEn: "Interior", labelSq: "Interier" },
-    { id: "product", labelEn: "Objects & Furniture", labelSq: "Mobilje & Objekte" },
-    { id: "restoration", labelEn: "Restoration", labelSq: "Restaurim" },
   ];
 
   const filteredProjects = PROJECTS.filter((p) => {
