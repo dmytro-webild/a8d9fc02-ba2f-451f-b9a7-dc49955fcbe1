@@ -185,7 +185,7 @@ export const PROJECTS: Project[] = [
       "Hapësira ndahet në tre zona të veçanta: një galeri publike ekspozuese arkitekture, një bibliotekë materialesh me gurë të papërpunuar dhe drurë, si dhe një studio me qetësi punë për arkitektët.",
       "Drita natyrale hyn përmes paneleve të xhamit me mat, duke krijuar hije gjeometrike mbi tryezat e bashkëpunimit prej lisi."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/wall-made-rectangle-even-stones_1194-7455.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797172865484-tkd4x1ri.jpg",
     heroImageAlt: "Wall made of rectangle even stones",
     gallery: [
       {
