@@ -249,7 +249,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/white-pillow-bed-with-light-lamp_74190-11947.jpg",
         alt: "White pillow on bed with light lamp",
-        captionEn: "Master sanctuary framed by continuous glass walls",
+        captionEn: "",
         captionSq: "Zona e gjumit kornizuar nga dritare te vazhdueshme xhami",
         aspect: "portrait"
       }
