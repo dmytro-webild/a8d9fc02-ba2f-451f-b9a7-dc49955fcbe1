@@ -133,7 +133,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797172116339-yr3ttyi0.jpg",
         alt: "3d rendering dining room and kitchen with luxury decor",
-        captionEn: "Exhibition lounge with custom low seating and travertine block table",
+        captionEn: "",
         captionSq: "Sallon ekspozimi me ulëse të ulëta dhe tryezë prej travertini",
         aspect: "wide"
       },
