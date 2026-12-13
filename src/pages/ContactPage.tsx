@@ -159,7 +159,7 @@ export default function ContactPage() {
                     name="project_type"
                     className="w-full bg-[#121110] border border-white/15 px-4 py-3 text-xs font-sans text-foreground focus:outline-none focus:border-foreground transition-colors"
                   >
-                    <option value="Residential Architecture">{t("Residential Architecture", "Arkitekturë Banim")}</option>
+                    <option value="commercial Architecture">{t("commercial Architecture", "Arkitekturë Banim")}</option>
                     <option value="interior Architecture">{t("interior Architecture", "Arkitekturë Komerciale")}</option>
                     <option value="Interior Architecture">{t("Interior Architecture", "Arkitekturë Interieri")}</option>
                     <option value="Furniture & Object Commission">{t("Furniture & Spatial Objects", "Mobilje & Objekte")}</option>
