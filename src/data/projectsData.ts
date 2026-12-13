@@ -140,7 +140,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797172175433-qop3qfop.jpg",
         alt: "Beautiful kitchen interior design",
-        captionEn: "Monolithic kitchen island in dark smoked oak and steel",
+        captionEn: "",
         captionSq: "Ishull kuzhine monolitik në lis të tymosur të errët dhe çelik",
         aspect: "landscape"
       },
