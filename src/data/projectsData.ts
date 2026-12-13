@@ -415,7 +415,7 @@ export const PROJECTS: Project[] = [
       "Volumi i sipërm dalës shtrihet 8 metra mbi terren, duke ofruar pamje mbi pyll. Muret e brendshme janë përfunduar me suva balte gri, çelik dhe ndriçim të fshehur.",
       "Një oborr i brendshëm atriumi lejon shiun dhe borën e dimrit të bien me qetësi në zemër të shtëpisë."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/luxurious-villa-with-modern-architectural-design_23-2151694029.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797194462505-vu19o84m.jpg",
     heroImageAlt: "Luxurious villa with modern architectural design",
     gallery: [
       {
