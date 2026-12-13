@@ -290,7 +290,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "People working in tech brand together",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/modern-architecture-building-blue-skies_1127-3196.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797175695988-u3mwdktr.jpg",
         alt: "Modern Architecture Building Blue Skies",
         captionEn: "",
         captionSq: "Ndërlidhja mes gurit të shekullit XIX dhe shkallëve minimale prej çeliku",
