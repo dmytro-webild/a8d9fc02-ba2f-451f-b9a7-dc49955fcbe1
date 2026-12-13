@@ -86,7 +86,7 @@ export default function FooterMinimal() {
             </p>
             <div className="space-y-2 font-mono text-xs text-muted-foreground leading-relaxed uppercase tracking-wider">
               <p className="text-foreground font-medium">DISENO STUDIO</p>
-              <p>Rruga Luan Haradinaj 45</p>
+              <p>Rruga c</p>
               <p>10000 Prishtina, Kosovo</p>
             </div>
           </div>
