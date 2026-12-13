@@ -421,7 +421,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/ai-generated-modern-styled-entryway_23-2150692243.jpg",
         alt: "Ai generated of modern styled entryway",
-        captionEn: "Central open sky courtyard centered around a preserved pine tree",
+        captionEn: "",
         captionSq: "Atrium me qiell të hapur rreth një pishte natyrore të ruajtur",
         aspect: "portrait"
       }
