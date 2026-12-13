@@ -198,7 +198,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/three-painted-ceramic-tiles-table_23-2148155161.jpg",
         alt: "Three painted ceramic tiles on table",
-        captionEn: "Material library featuring local Kosovo stones, metals and textiles",
+        captionEn: "",
         captionSq: "Biblioteka e materialeve me gurë lokalë të Kosovës, metale dhe tekstile",
         aspect: "landscape"
       }
