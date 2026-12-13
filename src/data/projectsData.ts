@@ -189,7 +189,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "Wall made of rectangle even stones",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/home-workspace-minimalistic-design_23-2148991468.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797173338313-sqm4b45t.jpg",
         alt: "Home workspace minimalistic design",
         captionEn: "",
         captionSq: "Zona e projektimit arkitekonik me sipërfaqe pune nga lisi masiv",
