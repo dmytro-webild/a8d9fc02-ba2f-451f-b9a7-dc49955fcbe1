@@ -85,8 +85,8 @@ export default function ContactPage() {
             {/* Atelier Image Preview */}
             <div className="aspect-[16/10] overflow-hidden border border-white/10 bg-[#121110]">
               <Media
-                src="photo://minimalist architecture office study studio desk natural light oak table"
-                alt="DISENO STUDIO Prishtina consultation space"
+                src="https://img.b2bpic.net/free-photo/serious-busy-woman-working-laptop-office-interior-copyspace_1163-4328.jpg"
+                alt="Serious busy woman working on laptop in office interior, copyspace"
                 className="w-full h-full object-cover filter contrast-[1.02]"
               />
             </div>
