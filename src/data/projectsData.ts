@@ -145,7 +145,7 @@ export const PROJECTS: Project[] = [
         aspect: "landscape"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/home-entrance-with-furniture-modern-decor_23-2150831994.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797172424811-nfu2qczp.jpg",
         alt: "Home entrance with furniture and modern decor",
         captionEn: "",
         captionSq: "Zonë ngrënieje e kornizuar nga perde liri dhe ndriçim i ulët ambientues",
