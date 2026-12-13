@@ -162,7 +162,7 @@ export default function ContactPage() {
                     <option value="commercial Architecture">{t("commercial Architecture", "Arkitekturë Banim")}</option>
                     <option value="interior Architecture">{t("interior Architecture", "Arkitekturë Komerciale")}</option>
                     <option value="Interior Architecture">{t("Interior Architecture", "Arkitekturë Interieri")}</option>
-                    <option value="Furniture & Object Commission">{t("Furniture & Spatial Objects", "Mobilje & Objekte")}</option>
+                    <option value="Furniture & Object Commission">{t("residential architecture", "Mobilje & Objekte")}</option>
                     <option value="Restoration">{t("Heritage Restoration", "Restaurim Trashëgimie")}</option>
                   </select>
                 </div>
