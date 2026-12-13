@@ -191,7 +191,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/home-workspace-minimalistic-design_23-2148991468.jpg",
         alt: "Home workspace minimalistic design",
-        captionEn: "Architectural draughting station with solid oak work surfaces",
+        captionEn: "",
         captionSq: "Zona e projektimit arkitekonik me sipërfaqe pune nga lisi masiv",
         aspect: "wide"
       },
