@@ -335,7 +335,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/hammocks-umbrellas_1203-409.jpg",
         alt: "Hammocks and umbrellas",
-        captionEn: "Scorched Ash Chair assembled with zero visible mechanical fasteners",
+        captionEn: "",
         captionSq: "Karrige me dru të djegur e montuar pa vida të dukshme",
         aspect: "landscape"
       }
