@@ -35,7 +35,7 @@ export default function StudioPage() {
       location: "Berlin / Prishtina",
     },
     {
-      year: "2024",
+      year: "2025",
       title: "Sharri Alpine Dwellings Feature",
       publisher: "El Croquis Kosovo Special Issue",
       location: "Madrid",
@@ -50,7 +50,7 @@ export default function StudioPage() {
 
   const awards = [
     { year: "2025", titleEn: "European Spatial Design Honor", titleSq: "Nderi Evropian i Dizajnit Hapësinor" },
-    { year: "2024", titleEn: "Kosovo National Architecture Prize", titleSq: "Çmimi Kombëtar i Arkitekturës së Kosovës" },
+    { year: "2025", titleEn: "Kosovo National Architecture Prize", titleSq: "Çmimi Kombëtar i Arkitekturës së Kosovës" },
     { year: "2023", titleEn: "Milan Design Week Objects Award", titleSq: "Çmimi i Objekteve në Javën e Dizajnit në Milano" },
   ];
 
