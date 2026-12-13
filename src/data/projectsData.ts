@@ -169,10 +169,10 @@ export const PROJECTS: Project[] = [
     year: "2025",
     locationEn: "Prishtina, Kosovo",
     locationSq: "Prishtinë, Kosovë",
-    area: "450 m²",
-    clientEn: "DISENO STUDIO Practice",
+    area: "115 m²",
+    clientEn: "private",
     clientSq: "Studio & Galeri DISENO STUDIO",
-    photographer: "Kosovo Arch Photo",
+    photographer: "",
     summaryEn: "A sophisticated urban interior combining panoramic city views,expressive marble,warm wood finishes and contemporary furniture.",
     summarySq: "Shtabi kryesor dhe laboratori i materialeve për DISENO STUDIO në Prishtinë, me mure suvaje gëlqereje dhe tryeza pune nga guri.",
     descriptionEn: [
