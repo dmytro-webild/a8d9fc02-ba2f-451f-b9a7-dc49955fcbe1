@@ -139,27 +139,6 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 </div>
               </div>
             </div>
-
-            {/* Architectural Specifications */}
-            {project.specs.length > 0 && (
-              <div className="pt-6 space-y-4">
-                <h4 className="text-[11px] font-sans tracking-[0.2em] uppercase text-muted-foreground font-semibold border-b border-white/10 pb-2">
-                  {t("Technical Specifications", "Specifikimet Teknike")}
-                </h4>
-                <div className="space-y-3">
-                  {project.specs.map((spec, idx) => (
-                    <div key={idx} className="space-y-0.5">
-                      <span className="text-[10px] font-sans uppercase tracking-widest text-muted-foreground block">
-                        {spec.labelEn}
-                      </span>
-                      <span className="text-xs font-sans text-foreground">
-                        {spec.valueEn}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
 
           {/* Architectural Narrative Description */}
