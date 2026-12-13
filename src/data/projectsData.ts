@@ -292,7 +292,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/modern-architecture-building-blue-skies_1127-3196.jpg",
         alt: "Modern Architecture Building Blue Skies",
-        captionEn: "Interplay between 19th-century river stone masonry and slender steel stairs",
+        captionEn: "",
         captionSq: "Ndërlidhja mes gurit të shekullit XIX dhe shkallëve minimale prej çeliku",
         aspect: "wide"
       }
