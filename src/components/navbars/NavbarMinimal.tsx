@@ -58,15 +58,14 @@ export default function NavbarMinimal() {
           {/* Brand logo */}
           <Link
             to="/"
-            className="group flex flex-col focus:outline-none"
+            className="group flex items-center focus:outline-none transition-opacity hover:opacity-85"
             aria-label="DISENO STUDIO Home"
           >
-            <span className="font-sans text-sm md:text-base font-semibold tracking-[0.25em] uppercase text-foreground group-hover:text-white transition-colors">
-              DISENO STUDIO
-            </span>
-            <span className="text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-muted-foreground font-mono">
-              PRISHTINA • KOSOVO
-            </span>
+            <img
+              src="https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797168240384-357isa2e.png"
+              alt="DISENO STUDIO"
+              className="h-8 md:h-9 w-auto object-contain mix-blend-screen"
+            />
           </Link>
 
           {/* Desktop Nav Links */}
