@@ -419,7 +419,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "Luxurious villa with modern architectural design",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/ai-generated-modern-styled-entryway_23-2150692243.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797194837397-hg3indsl.jpg",
         alt: "Ai generated of modern styled entryway",
         captionEn: "",
         captionSq: "Atrium me qiell të hapur rreth një pishte natyrore të ruajtur",
