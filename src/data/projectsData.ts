@@ -51,7 +51,7 @@ export const PROJECTS: Project[] = [
     clientEn: "Private Residence",
     clientSq: "Residencë Private",
     photographer: "Kosovo Arch Photo",
-    summaryEn: "A monolithic alpine dwelling reinterpreting traditional mountain stone towers through pure minimalist geometry.",
+    summaryEn: "An interior defined by materiality,balance and timeless elegance",
     summarySq: "Një shtëpi alpine monolitike që riinterpreton kullat e tradicionales së gurit përmes gjeometrisë me me minimalizëm të pastër.",
     descriptionEn: [
       "Nestled into the rugged slope of the Rugova Mountains, The Amber Residence stands as an inquiry into permanence and shelter. Drawing inspiration from historical vernacular stone towers (Kulla), the building utilizes hand-chiselled local basalt stone layered over insulated exposed concrete structures.",
