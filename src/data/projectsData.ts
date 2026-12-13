@@ -236,7 +236,7 @@ export const PROJECTS: Project[] = [
       "Atmoshfera e brendshme përqendrohet në ngrohtësinë taktile: mobilje liri të ulëta, oxhak prej gurit bazalt dhe dritare në lartësi të plotë me pamje nga pyjet e pishtave.",
       "Tranzicionet hapësinore janë të qeta, duke lënë dritën e malit të përcaktojë ritmin e ditës."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/lonely-cabin-stands-before-mountains-covered-with-snow_1304-5338.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797173887424-ccqirm55.jpg",
     heroImageAlt: "Lonely cabin stands before the mountains covered with snow",
     gallery: [
       {
