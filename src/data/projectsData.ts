@@ -247,7 +247,7 @@ export const PROJECTS: Project[] = [
         aspect: "wide"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/white-pillow-bed-with-light-lamp_74190-11947.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797174383095-4enbwz57.jpg",
         alt: "White pillow on bed with light lamp",
         captionEn: "",
         captionSq: "Zona e gjumit kornizuar nga dritare te vazhdueshme xhami",
