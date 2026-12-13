@@ -308,7 +308,7 @@ export const PROJECTS: Project[] = [
     slug: "elemental-objects-collection",
     title: "The Marble Residence",
     category: "product",
-    categoryLabelEn: "Furniture & Spatial Objects",
+    categoryLabelEn: "residential architecture",
     categoryLabelSq: "Mobilje & Objekte Hapësinore",
     year: "2025",
     locationEn: "Prishtine / Kosovo",
