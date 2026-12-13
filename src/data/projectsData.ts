@@ -83,7 +83,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170846823-miv6c38m.jpg",
         alt: "Ocean view bedroom",
-        captionEn: "Master bedroom overlooking pine forests",
+        captionEn: "",
         captionSq: "Doma kryesore e gjumit me pamje nga pyjet e pishtave",
         aspect: "portrait"
       },
