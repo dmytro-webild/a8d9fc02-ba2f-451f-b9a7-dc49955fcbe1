@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = [
     slug: "prishtina-atelier-gallery",
     title: "Urban Silhouette",
     category: "commercial",
-    categoryLabelEn: "Commercial Architecture",
+    categoryLabelEn: "interior Architecture",
     categoryLabelSq: "Arkitekturë Komerciale",
     year: "2024",
     locationEn: "Prishtina, Kosovo",
