@@ -286,7 +286,7 @@ export const PROJECTS: Project[] = [
       "Struktura e vjetër e gurit u konsolidua me mortaja gëlqereje me metoda tradicionale, ndërsa një pavilion minimalist prej xhami dhe çeliku të oksiduar u vendos në oborr.",
       "Projekti u nderua me çmime kombëtare arkitekture për balancën mes memories historike dhe minimalizmit bashkëkohor."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/people-working-tech-brand-together_23-2150966169.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797175017544-f8i9nifa.jpg",
     heroImageAlt: "People working in tech brand together",
     gallery: [
       {
