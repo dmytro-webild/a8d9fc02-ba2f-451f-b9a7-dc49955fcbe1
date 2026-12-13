@@ -29,8 +29,8 @@ export default function ServicesPage() {
         "Dokumentacion i Plotë i Ndërtimit & Lejet Nukleare",
         "Koordinim i Plotë me Inxhinierët Strukturalë"
       ],
-      image: "photo://minimalist architecture concrete stone exterior rugova valley",
-      imageAlt: "DISENO STUDIO Architectural Design Service",
+      image: "https://img.b2bpic.net/free-photo/view-city-building-with-daylight-shadows_23-2149080237.jpg",
+      imageAlt: "View of city building with daylight shadows",
     },
     {
       id: "interior",
@@ -53,8 +53,8 @@ export default function ServicesPage() {
         "Ndriçim Arkitektonik i Fshehur & Koncepte Hijesh",
         "Përzgjedhje e Tekstileve, Mineraleve & Metaleve"
       ],
-      image: "photo://minimalist penthouse interior living room art gallery monochrome",
-      imageAlt: "DISENO STUDIO Interior Architecture Service",
+      image: "https://img.b2bpic.net/free-photo/modern-living-room-with-natural-light-plants_9975-134630.jpg",
+      imageAlt: "Modern Living Room with Natural Light and Plants",
     },
     {
       id: "objects",
@@ -77,8 +77,8 @@ export default function ServicesPage() {
         "Detaje Prej Bronzi të Patinuar për Arkitekturë",
         "Montim Me Dru Masiv Pa Vida të Dukshme"
       ],
-      image: "photo://minimalist stone furniture coffee table solid basalt sculpted object museum exhibition studio",
-      imageAlt: "DISENO STUDIO Custom Furniture Objects Service",
+      image: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      imageAlt: "minimalist stone furniture coffee table solid basalt sculpted object museum exhibition studio",
     },
     {
       id: "restoration",
