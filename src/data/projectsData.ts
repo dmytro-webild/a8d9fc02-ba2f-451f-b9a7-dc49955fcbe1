@@ -162,7 +162,7 @@ export const PROJECTS: Project[] = [
   {
     id: "prishtina-atelier-gallery",
     slug: "prishtina-atelier-gallery",
-    title: "Minimalist Atelier & Practice Space",
+    title: "Urban Silhouette",
     category: "commercial",
     categoryLabelEn: "Commercial Architecture",
     categoryLabelSq: "Arkitekturë Komerciale",
@@ -173,7 +173,7 @@ export const PROJECTS: Project[] = [
     clientEn: "DISENO STUDIO Practice",
     clientSq: "Studio & Galeri DISENO STUDIO",
     photographer: "Kosovo Arch Photo",
-    summaryEn: "The headquarters and material laboratory for DISENO STUDIO in Prishtina, featuring expansive lime-wash walls and stone workbenches.",
+    summaryEn: "A sophisticated urban interior combining panoramic city views,expressive marble,warm wood finishes and contemporary furniture.",
     summarySq: "Shtabi kryesor dhe laboratori i materialeve për DISENO STUDIO në Prishtinë, me mure suvaje gëlqereje dhe tryeza pune nga guri.",
     descriptionEn: [
       "Designed as a permanent physical manifesto for DISENO STUDIO's philosophy, the Prishtina Atelier occupies a restored mid-century industrial building.",
