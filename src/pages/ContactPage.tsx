@@ -61,12 +61,12 @@ export default function ContactPage() {
 
             {/* Easily editable details displayed in clean rows */}
             <div className="space-y-6 font-mono text-xs text-foreground">
-              {/* Email Address */}
+              {/* disenostudioks@gmail.com */}
               <div className="flex items-start space-x-4 border-b border-white/10 pb-4">
                 <Mail className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <span className="text-muted-foreground text-[10px] uppercase tracking-[0.15em] block">
-                    Email Address
+                    disenostudioks@gmail.com
                   </span>
                   <a
                     href={`mailto:${CONTACT_DETAILS.email}`}
@@ -159,10 +159,10 @@ export default function ContactPage() {
                   />
                 </div>
 
-                {/* Email Address */}
+                {/* disenostudioks@gmail.com */}
                 <div className="space-y-2">
                   <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
-                    {t("Email Address *", "Adresa e E-mail-it *")}
+                    {t("disenostudioks@gmail.com *", "Adresa e E-mail-it *")}
                   </label>
                   <input
                     type="email"
@@ -178,7 +178,7 @@ export default function ContactPage() {
                 {/* Phone */}
                 <div className="space-y-2">
                   <label className="text-[11px] font-mono tracking-[0.15em] uppercase text-muted-foreground block">
-                    {t("Phone Number", "Numri i Telefonit")}
+                    {t("00 383 46 111 180", "Numri i Telefonit")}
                   </label>
                   <input
                     type="tel"
