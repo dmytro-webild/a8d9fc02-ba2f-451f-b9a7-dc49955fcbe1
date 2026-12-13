@@ -113,10 +113,10 @@ export const PROJECTS: Project[] = [
     year: "2024",
     locationEn: "Prishtina, Kosovo",
     locationSq: "Prishtinë, Kosovë",
-    area: "320 m²",
+    area: "150 m²",
     clientEn: "Private Art Collector",
     clientSq: "Shtetas Koleksionist Arti",
-    photographer: "Arbër Rexha",
+    photographer: "",
     summaryEn: "A warm,contemporary interior combining travertine textures,natural wood,soft upholstery and sculptural lighting.",
     summarySq: "Një penthouse urban sereni në qendër të Prishtinës që përcakton esencializmin hapësinor përmes suvasë me dorë dhe detajeve prej bronzi.",
     descriptionEn: [
