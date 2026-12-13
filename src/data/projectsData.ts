@@ -363,9 +363,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "Warm textures,soft silhouettes and understated sophistication.",
     summarySq: "Një kantinë me beton të miksuar me dhe natyral e integruar në kodrat me vreshta dhe me bodrume nën-tokësore.",
     descriptionEn: [
-      "Set amongst the sun-drenched terraced vineyards of Rahovec, the Dukagjini Pavilion emerges seamlessly from the earth. The building utilizes pigment-dyed rammed concrete mixed with local terracotta soil, anchoring the structure physically to the terrain.",
-      "The lower vault maintains constant natural humidity and cool temperatures for oak barrel aging, while the upper glass pavilion provides a contemplative tasting space with views extending across the Dukagjini plain.",
-      "Every detail honors agricultural restraint, subterranean tranquility, and shadow."
+      "The concept embraces material continuity and quiet luxury, creating a harmonious dialogue between warm wood surfaces, expressive marble accents and soft, organic furniture. Integrated cabinetry and architectural lighting emphasize clean lines, while contrasting textures and sculptural elements introduce depth and character. The result is an intimate, sophisticated interior that balances contemporary aesthetics with everyday comfort.",
+      "",
+      ""
     ],
     descriptionSq: [
       "E vendosur mes kodrave me vreshta të Rahovecit, Pavilion Dukagjini del me natyrshmëri nga dheu. Ndërtesa përdor beton me ngjyrë natyrore të miksuar me dheun lokal.",
