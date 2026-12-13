@@ -81,7 +81,7 @@ export const PROJECTS: Project[] = [
         aspect: "landscape"
       },
       {
-        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170815631-df3yywob.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170846823-miv6c38m.jpg",
         alt: "Ocean view bedroom",
         captionEn: "Master bedroom overlooking pine forests",
         captionSq: "Doma kryesore e gjumit me pamje nga pyjet e pishtave",
