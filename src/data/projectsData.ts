@@ -166,7 +166,7 @@ export const PROJECTS: Project[] = [
     category: "commercial",
     categoryLabelEn: "interior Architecture",
     categoryLabelSq: "Arkitekturë Komerciale",
-    year: "2024",
+    year: "2025",
     locationEn: "Prishtina, Kosovo",
     locationSq: "Prishtinë, Kosovë",
     area: "450 m²",
