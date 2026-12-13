@@ -29,19 +29,19 @@ export default function StudioPage() {
 
   const monographs = [
     {
-      year: "2025",
+      year: "2026",
       title: "Tactile Monoliths: Architectural Works in Kosovo",
       publisher: "Hatje Cantz Architecture Press",
       location: "Berlin / Prishtina",
     },
     {
-      year: "2025",
+      year: "2026",
       title: "Sharri Alpine Dwellings Feature",
       publisher: "El Croquis Kosovo Special Issue",
       location: "Madrid",
     },
     {
-      year: "2025",
+      year: "2026",
       title: "Essential Living: Spatial Tranquility",
       publisher: "Architectural Digest International",
       location: "Milan",
@@ -49,9 +49,9 @@ export default function StudioPage() {
   ];
 
   const awards = [
-    { year: "2025", titleEn: "European Spatial Design Honor", titleSq: "Nderi Evropian i Dizajnit Hapësinor" },
-    { year: "2025", titleEn: "Kosovo National Architecture Prize", titleSq: "Çmimi Kombëtar i Arkitekturës së Kosovës" },
-    { year: "2025", titleEn: "Milan Design Week Objects Award", titleSq: "Çmimi i Objekteve në Javën e Dizajnit në Milano" },
+    { year: "2026", titleEn: "European Spatial Design Honor", titleSq: "Nderi Evropian i Dizajnit Hapësinor" },
+    { year: "2026", titleEn: "Kosovo National Architecture Prize", titleSq: "Çmimi Kombëtar i Arkitekturës së Kosovës" },
+    { year: "2026", titleEn: "Milan Design Week Objects Award", titleSq: "Çmimi i Objekteve në Javën e Dizajnit në Milano" },
   ];
 
   return (
