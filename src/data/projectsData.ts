@@ -378,7 +378,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797193547041-et5t6xkl.jpg",
         alt: "Side view man looking at wine glass",
-        captionEn: "Subterranean barrel vault formed with earth-pigmented concrete",
+        captionEn: "",
         captionSq: "Bodrum i poshtëm me beton me pigment dheu natyror",
         aspect: "wide"
       }
