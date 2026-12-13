@@ -399,10 +399,10 @@ export const PROJECTS: Project[] = [
     year: "2026",
     locationEn: "palase,albania",
     locationSq: "Rezidenca Germia, Prishtinë",
-    area: "490 m²",
-    clientEn: "Private Client",
+    area: "120 m²",
+    clientEn: "Private ",
     clientSq: "Klient Privat",
-    photographer: "Kosovo Arch Photo",
+    photographer: "",
     summaryEn: "Natural textures,coastal serenity and uninterrupted sea views",
     summarySq: "Një rezidencë me arkitekturë minimaliste monolitike mbi pyllin me pishta në kufi të Parkut të Gërmisë.",
     descriptionEn: [
