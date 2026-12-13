@@ -147,7 +147,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/home-entrance-with-furniture-modern-decor_23-2150831994.jpg",
         alt: "Home entrance with furniture and modern decor",
-        captionEn: "Dining room framed by sheer linen drapes and low ambient lighting",
+        captionEn: "",
         captionSq: "Zonë ngrënieje e kornizuar nga perde liri dhe ndriçim i ulët ambientues",
         aspect: "portrait"
       }
