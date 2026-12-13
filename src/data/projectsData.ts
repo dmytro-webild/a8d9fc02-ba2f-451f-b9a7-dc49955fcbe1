@@ -67,7 +67,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "View of luxurious villa with modern architectural design",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/neo-brutalism-inspired-building_23-2151004706.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170301137-4bb3iqao.jpg",
         alt: "Neo-brutalism inspired building",
         captionEn: "Monolithic stone exterior integrated into mountain topography",
         captionSq: "Eksterier monolitik i gurit i integruar në topografinë e malit",
