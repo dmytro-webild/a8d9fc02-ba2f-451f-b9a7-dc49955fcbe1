@@ -333,7 +333,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "The Marble Residence architectural furniture design",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/hammocks-umbrellas_1203-409.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797193024480-nvv9ogi6.jpg",
         alt: "Hammocks and umbrellas",
         captionEn: "",
         captionSq: "Karrige me dru të djegur e montuar pa vida të dukshme",
