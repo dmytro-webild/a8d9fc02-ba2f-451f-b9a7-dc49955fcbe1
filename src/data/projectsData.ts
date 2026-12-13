@@ -196,7 +196,7 @@ export const PROJECTS: Project[] = [
         aspect: "wide"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/three-painted-ceramic-tiles-table_23-2148155161.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797173364546-dovoobdr.jpg",
         alt: "Three painted ceramic tiles on table",
         captionEn: "",
         captionSq: "Biblioteka e materialeve me gurë lokalë të Kosovës, metale dhe tekstile",
