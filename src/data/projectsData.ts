@@ -63,33 +63,33 @@ export const PROJECTS: Project[] = [
       "Hapësirat e brendshme zhvillohen në një sekuencë të vazhdueshme hapësinore rreth oxhakut me lartësi të dyfishtë. Dritaret e mëdha pa kornizë kornizojnë pamjet panoramike të kreshtave të pishtave alpine.",
       "Çdo detaj—nga mobiljet me lis të tymosur te suvaja me teksturë me dorë—është punuar nga zejtarë lokalë të Kosovës në dialog të ngushtë me arkitektët e DISENO STUDIO."
     ],
-    heroImage: "photo://minimalist stone alpine villa architecture monolithic concrete facade rugova mountain dusk",
-    heroImageAlt: "Kulla e Gurit stone alpine villa exterior facade dusk",
+    heroImage: "https://img.b2bpic.net/free-photo/view-luxurious-villa-with-modern-architectural-design_23-2151694151.jpg",
+    heroImageAlt: "View of luxurious villa with modern architectural design",
     gallery: [
       {
-        src: "photo://minimalist architecture concrete stone exterior rugova valley",
-        alt: "Exterior facade view of Kulla e Gurit stone residence",
+        src: "https://img.b2bpic.net/free-photo/neo-brutalism-inspired-building_23-2151004706.jpg",
+        alt: "Neo-brutalism inspired building",
         captionEn: "Monolithic stone exterior integrated into mountain topography",
         captionSq: "Eksterier monolitik i gurit i integruar në topografinë e malit",
         aspect: "wide"
       },
       {
-        src: "photo://minimalist interior living room raw concrete walls fireplace smoked oak floor",
-        alt: "Living room with raw concrete walls and central fireplace",
+        src: "https://img.b2bpic.net/free-photo/cozy-cabin-fireplace-winter_23-2151976294.jpg",
+        alt: "Cozy cabin fireplace in winter",
         captionEn: "Central hearth with raw concrete and warm timber joinery",
         captionSq: "Oxhaku qendror me beton të ekspozuar dhe drurë të ngrohtë",
         aspect: "landscape"
       },
       {
-        src: "photo://minimalist interior bedroom large window mountain view muted linen bedding",
-        alt: "Master bedroom facing mountain vistas",
+        src: "https://img.b2bpic.net/free-photo/ocean-view-bedroom_23-2151945698.jpg",
+        alt: "Ocean view bedroom",
         captionEn: "Master bedroom overlooking pine forests",
         captionSq: "Doma kryesore e gjumit me pamje nga pyjet e pishtave",
         aspect: "portrait"
       },
       {
-        src: "photo://minimalist bathroom honed basalt stone tub natural light skylight",
-        alt: "Basalt stone bathroom with natural light",
+        src: "https://img.b2bpic.net/free-photo/modern-interior-design-interior_23-2151929560.jpg",
+        alt: "Modern interior design interior",
         captionEn: "Honed basalt tub with overhead sunlight shadow detail",
         captionSq: "Vaskë nga gur bazalti me lojë dritë-hije natyrore",
         aspect: "square"
@@ -129,26 +129,26 @@ export const PROJECTS: Project[] = [
       "Një seri panelesh rrëshqitëse në lartësi të plotë prej bronzi të patinuar mundësojnë transformimin e hapësirës nga zona private e banimit në një salon ekspozues arti.",
       "Paleta e materialeve është strikt monokromatike: dysheme mikro-sementi në tone grafiti, mure me suva gëlqereje, pajisje alumini të errët dhe tekstile liri."
     ],
-    heroImage: "photo://minimalist architecture penthouse interior living room art gallery lighting low key monochrome",
-    heroImageAlt: "Luan Haradinaj Loft interior living space with minimalist furniture",
+    heroImage: "https://img.b2bpic.net/free-photo/3d-render-room-interior-with-blank-canvas-wall_1048-6283.jpg",
+    heroImageAlt: "3d render of a room interior with blank canvas on wall",
     gallery: [
       {
-        src: "photo://minimalist interior gallery lounge custom sofa travertine table minimalist art",
-        alt: "Gallery lounge with bespoke sofa and raw travertine table",
+        src: "https://img.b2bpic.net/free-photo/3d-rendering-dining-room-kitchen-with-luxury-decor_105762-2056.jpg",
+        alt: "3d rendering dining room and kitchen with luxury decor",
         captionEn: "Exhibition lounge with custom low seating and travertine block table",
         captionSq: "Sallon ekspozimi me ulëse të ulëta dhe tryezë prej travertini",
         aspect: "wide"
       },
       {
-        src: "photo://minimalist kitchen dark matte black oak kitchen island minimalist architectural line",
-        alt: "Minimalist dark oak kitchen island with seamless joinery",
+        src: "https://img.b2bpic.net/free-photo/beautiful-kitchen-interior-design_23-2150976513.jpg",
+        alt: "Beautiful kitchen interior design",
         captionEn: "Monolithic kitchen island in dark smoked oak and steel",
         captionSq: "Ishull kuzhine monolitik në lis të tymosur të errët dhe çelik",
         aspect: "landscape"
       },
       {
-        src: "photo://minimalist dining space dark oak table linen curtains subtle architectural light",
-        alt: "Dining area with custom smoked oak dining table",
+        src: "https://img.b2bpic.net/free-photo/home-entrance-with-furniture-modern-decor_23-2150831994.jpg",
+        alt: "Home entrance with furniture and modern decor",
         captionEn: "Dining room framed by sheer linen drapes and low ambient lighting",
         captionSq: "Zonë ngrënieje e kornizuar nga perde liri dhe ndriçim i ulët ambientues",
         aspect: "portrait"
@@ -187,19 +187,19 @@ export const PROJECTS: Project[] = [
       "Hapësira ndahet në tre zona të veçanta: një galeri publike ekspozuese arkitekture, një bibliotekë materialesh me gurë të papërpunuar dhe drurë, si dhe një studio me qetësi punë për arkitektët.",
       "Drita natyrale hyn përmes paneleve të xhamit me mat, duke krijuar hije gjeometrike mbi tryezat e bashkëpunimit prej lisi."
     ],
-    heroImage: "photo://minimalist interior architecture office study studio desk raw stone wall architectural library",
-    heroImageAlt: "DISENO STUDIO main workspace and material archive in Prishtina",
+    heroImage: "https://img.b2bpic.net/free-photo/wall-made-rectangle-even-stones_1194-7455.jpg",
+    heroImageAlt: "Wall made of rectangle even stones",
     gallery: [
       {
-        src: "photo://minimalist architecture office design desk natural light oak table",
-        alt: "Architectural studio draughting tables and study zone",
+        src: "https://img.b2bpic.net/free-photo/home-workspace-minimalistic-design_23-2148991468.jpg",
+        alt: "Home workspace minimalistic design",
         captionEn: "Architectural draughting station with solid oak work surfaces",
         captionSq: "Zona e projektimit arkitekonik me sipërfaqe pune nga lisi masiv",
         aspect: "wide"
       },
       {
-        src: "photo://minimalist material sample library architectural stone wood metals display",
-        alt: "Material sample archive wall with stone and timber samples",
+        src: "https://img.b2bpic.net/free-photo/three-painted-ceramic-tiles-table_23-2148155161.jpg",
+        alt: "Three painted ceramic tiles on table",
         captionEn: "Material library featuring local Kosovo stones, metals and textiles",
         captionSq: "Biblioteka e materialeve me gurë lokalë të Kosovës, metale dhe tekstile",
         aspect: "landscape"
@@ -238,19 +238,19 @@ export const PROJECTS: Project[] = [
       "Atmoshfera e brendshme përqendrohet në ngrohtësinë taktile: mobilje liri të ulëta, oxhak prej gurit bazalt dhe dritare në lartësi të plotë me pamje nga pyjet e pishtave.",
       "Tranzicionet hapësinore janë të qeta, duke lënë dritën e malit të përcaktojë ritmin e ditës."
     ],
-    heroImage: "photo://minimalist blackened wood architecture villa snow mountain timber chalet dusk",
-    heroImageAlt: "Brezovica mountain villa exterior in winter landscape",
+    heroImage: "https://img.b2bpic.net/free-photo/lonely-cabin-stands-before-mountains-covered-with-snow_1304-5338.jpg",
+    heroImageAlt: "Lonely cabin stands before the mountains covered with snow",
     gallery: [
       {
-        src: "photo://minimalist chalet interior fireplace dark wood walls glass window snow view",
-        alt: "Living area with dark timber walls and floor glass facing snowy pine trees",
+        src: "https://img.b2bpic.net/free-photo/front-view-interior-room-design-concept_23-2148786479.jpg",
+        alt: "Front view of interior room design concept",
         captionEn: "Living room with board-formed concrete fireplace and snowy forest backdrop",
         captionSq: "Dhoma e ditës me oxhak betoni dhe pamje nga pylli me borë",
         aspect: "wide"
       },
       {
-        src: "photo://minimalist bedroom low wood bed frame mountain snow light minimal",
-        alt: "Minimalist master bedroom with panoramic mountain frame",
+        src: "https://img.b2bpic.net/free-photo/white-pillow-bed-with-light-lamp_74190-11947.jpg",
+        alt: "White pillow on bed with light lamp",
         captionEn: "Master sanctuary framed by continuous glass walls",
         captionSq: "Zona e gjumit kornizuar nga dritare te vazhdueshme xhami",
         aspect: "portrait"
@@ -288,12 +288,12 @@ export const PROJECTS: Project[] = [
       "Struktura e vjetër e gurit u konsolidua me mortaja gëlqereje me metoda tradicionale, ndërsa një pavilion minimalist prej xhami dhe çeliku të oksiduar u vendos në oborr.",
       "Projekti u nderua me çmime kombëtare arkitekture për balancën mes memories historike dhe minimalizmit bashkëkohor."
     ],
-    heroImage: "photo://minimalist historical stone courtyard architecture glass pavilion steel restoration prizren",
-    heroImageAlt: "Prizren Cultural Pavilion courtyard with restored stone masonry and steel glass intervention",
+    heroImage: "https://img.b2bpic.net/free-photo/people-working-tech-brand-together_23-2150966169.jpg",
+    heroImageAlt: "People working in tech brand together",
     gallery: [
       {
-        src: "photo://minimalist stone wall restoration steel staircase glass roof exhibition",
-        alt: "Restored stone wall with modern steel staircase gallery inside Prizren complex",
+        src: "https://img.b2bpic.net/free-photo/modern-architecture-building-blue-skies_1127-3196.jpg",
+        alt: "Modern Architecture Building Blue Skies",
         captionEn: "Interplay between 19th-century river stone masonry and slender steel stairs",
         captionSq: "Ndërlidhja mes gurit të shekullit XIX dhe shkallëve minimale prej çeliku",
         aspect: "wide"
@@ -331,12 +331,12 @@ export const PROJECTS: Project[] = [
       "Koleksioni përfshin Tryezën e Ulët prej Bazalti (e skulpturuar nga një bllok masiv guri), Karren me Dru me Teksturë dhe Ndriçuesin nga Bronzi.",
       "Objektet theksojnë peshën, ngrohtësinë taktile dhe proporcionet gjeometrike që ankorohen në hapësirë."
     ],
-    heroImage: "photo://minimalist stone furniture coffee table solid basalt sculpted object museum exhibition studio",
-    heroImageAlt: "Solid basalt stone low table from DISENO STUDIO Edition 01 collection",
+    heroImage: "https://img.b2bpic.net/free-photo/grilled-champignons-wooden-board-grey-surface_114579-85756.jpg",
+    heroImageAlt: "Grilled champignons on wooden board over grey surface",
     gallery: [
       {
-        src: "photo://minimalist chair design dark scorched wood lounge chair sculptural lighting",
-        alt: "Sculptural Scorched Ash lounge chair detail",
+        src: "https://img.b2bpic.net/free-photo/hammocks-umbrellas_1203-409.jpg",
+        alt: "Hammocks and umbrellas",
         captionEn: "Scorched Ash Chair assembled with zero visible mechanical fasteners",
         captionSq: "Karrige me dru të djegur e montuar pa vida të dukshme",
         aspect: "landscape"
@@ -374,12 +374,12 @@ export const PROJECTS: Project[] = [
       "Bodrumi i poshtëm mban lagështi natyrore për vjetrimin e verës në fuçi lisi, ndërsa pavilion i sipërm prej xhami ofron hapësirë shijimi me pamje nga rrafshi i Dukagjinit.",
       "Çdo detaj nderon thjeshtësinë bujqësore, qetësinë nëntokësore dhe hijen."
     ],
-    heroImage: "photo://minimalist architectural rammed earth concrete pavilion vineyard landscape dusk",
-    heroImageAlt: "Dukagjini Valley Winery rammed concrete pavilion exterior at dusk",
+    heroImage: "https://img.b2bpic.net/free-photo/closeup-shot-edge-modern-architecture_181624-2022.jpg",
+    heroImageAlt: "Closeup shot of the edge of a modern architecture",
     gallery: [
       {
-        src: "photo://minimalist subterranean winery barrel aging vault arch light detail",
-        alt: "Subterranean wine vault with arched concrete structural ribs",
+        src: "https://img.b2bpic.net/free-photo/side-view-man-looking-wine-glass_23-2149428836.jpg",
+        alt: "Side view man looking at wine glass",
         captionEn: "Subterranean barrel vault formed with earth-pigmented concrete",
         captionSq: "Bodrum i poshtëm me beton me pigment dheu natyror",
         aspect: "wide"
@@ -417,12 +417,12 @@ export const PROJECTS: Project[] = [
       "Volumi i sipërm dalës shtrihet 8 metra mbi terren, duke ofruar pamje mbi pyll. Muret e brendshme janë përfunduar me suva balte gri, çelik dhe ndriçim të fshehur.",
       "Një oborr i brendshëm atriumi lejon shiun dhe borën e dimrit të bien me qetësi në zemër të shtëpisë."
     ],
-    heroImage: "photo://minimalist cantilever concrete villa architecture pine forest trees dusk",
-    heroImageAlt: "Germia Monolith Villa cantilevered concrete volume amidst pine trees",
+    heroImage: "https://img.b2bpic.net/free-photo/luxurious-villa-with-modern-architectural-design_23-2151694029.jpg",
+    heroImageAlt: "Luxurious villa with modern architectural design",
     gallery: [
       {
-        src: "photo://minimalist atrium garden inside concrete house interior pine tree light pool",
-        alt: "Central atrium garden with pine tree inside concrete house",
+        src: "https://img.b2bpic.net/free-photo/ai-generated-modern-styled-entryway_23-2150692243.jpg",
+        alt: "Ai generated of modern styled entryway",
         captionEn: "Central open sky courtyard centered around a preserved pine tree",
         captionSq: "Atrium me qiell të hapur rreth një pishte natyrore të ruajtur",
         aspect: "portrait"
