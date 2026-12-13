@@ -176,9 +176,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "A sophisticated urban interior combining panoramic city views,expressive marble,warm wood finishes and contemporary furniture.",
     summarySq: "Shtabi kryesor dhe laboratori i materialeve për DISENO STUDIO në Prishtinë, me mure suvaje gëlqereje dhe tryeza pune nga guri.",
     descriptionEn: [
-      "Designed as a permanent physical manifesto for DISENO STUDIO's philosophy, the Prishtina Atelier occupies a restored mid-century industrial building.",
-      "The space is divided into three distinct zones: a public architectural exhibition gallery, a material reference library featuring raw stone, metal and timber samples, and an quiet draughting studio for the practice's architects.",
-      "Natural daylight penetrates through floor-to-ceiling frosted glass panels, casting soft geometric shadows across large oak collaboration tables."
+      "The concept explores the relationship between urban surroundings and the intimacy of a private living environment. Expansive windows frame the cityscape, allowing natural light and the surrounding architecture to become part of the interior experience.Warm herringbone flooring, marble surfaces and neutral textiles establish a cohesive material palette, while geometric mirrors and smoked-glass lighting introduce depth, reflection and visual character.The living and dining areas emphasize openness and spatial continuity, while the bedroom adopts a quieter architectural language focused on relaxation and comfort. Expressive terrazzo surfaces introduce a distinctive material identity within the bathroom.The design embodies a contemporary vision of urban living, where refined detailing, material contrasts and thoughtful proportions create a timeless residential atmosphere.",
+      "",
+      ""
     ],
     descriptionSq: [
       "Projektuar si një manifest fizik i përhershëm për filozofinë e DISENO STUDIO, Atelier i Prishtinës zë një ndërtesë industriale të restored nga mesi i shekullit të 20-të.",
