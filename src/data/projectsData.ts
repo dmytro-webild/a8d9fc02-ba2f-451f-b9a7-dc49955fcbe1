@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
       "Hapësirat e brendshme zhvillohen në një sekuencë të vazhdueshme hapësinore rreth oxhakut me lartësi të dyfishtë. Dritaret e mëdha pa kornizë kornizojnë pamjet panoramike të kreshtave të pishtave alpine.",
       "Çdo detaj—nga mobiljet me lis të tymosur te suvaja me teksturë me dorë—është punuar nga zejtarë lokalë të Kosovës në dialog të ngushtë me arkitektët e DISENO STUDIO."
     ],
-    heroImage: "https://img.b2bpic.net/free-photo/view-luxurious-villa-with-modern-architectural-design_23-2151694151.jpg",
+    heroImage: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170019475-a92qzgm1.jpg",
     heroImageAlt: "View of luxurious villa with modern architectural design",
     gallery: [
       {
