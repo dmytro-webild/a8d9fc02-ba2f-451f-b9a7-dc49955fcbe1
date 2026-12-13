@@ -15,7 +15,7 @@ const CONTACT_DETAILS = {
   address: {
     name: "DISENO STUDIO",
     street: "Rruga Luan Haradinaj 45",
-    city: "10000 Prishtina, Kosovo",
+    city: "10000 hannover, germany",
   },
   hours: {
     en: "Mon - Fri: 09:00 - 18:00 CET",
