@@ -8,7 +8,7 @@ import BlurReveal from "@/components/kit/BlurReveal";
 export default function ProjectDetailPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { lang, t } = useLanguage();
+  const { t } = useLanguage();
 
   const projectIndex = PROJECTS.findIndex((p) => p.id === id || p.slug === id);
   const project = PROJECTS[projectIndex];
@@ -33,10 +33,10 @@ export default function ProjectDetailPage() {
   const prevProject = PROJECTS[(projectIndex - 1 + PROJECTS.length) % PROJECTS.length];
   const nextProject = PROJECTS[(projectIndex + 1) % PROJECTS.length];
 
-  const categoryLabel = lang === "sq" ? project.categoryLabelSq : project.categoryLabelEn;
-  const location = lang === "sq" ? project.locationSq : project.locationEn;
-  const client = lang === "sq" ? project.clientSq : project.clientEn;
-  const descriptions = lang === "sq" ? project.descriptionSq : project.descriptionEn;
+  const categoryLabel = project.categoryLabelEn;
+  const location = project.locationEn;
+  const client = project.clientEn;
+  const descriptions = project.descriptionEn;
 
   return (
     <div className="pb-[var(--section-space)] space-y-16">
@@ -67,7 +67,7 @@ export default function ProjectDetailPage() {
               {project.title}
             </h1>
             <p className="font-serif text-xl md:text-2xl italic text-muted-foreground max-w-3xl leading-relaxed">
-              {lang === "sq" ? project.summarySq : project.summaryEn}
+              {project.summaryEn}
             </p>
           </div>
         </BlurReveal>
@@ -145,10 +145,10 @@ export default function ProjectDetailPage() {
                   {project.specs.map((spec, idx) => (
                     <div key={idx} className="space-y-1">
                       <span className="text-[10px] font-sans uppercase tracking-widest text-muted-foreground block">
-                        {lang === "sq" ? spec.labelSq : spec.labelEn}
+                        {spec.labelEn}
                       </span>
                       <span className="text-xs font-sans text-foreground">
-                        {lang === "sq" ? spec.valueSq : spec.valueEn}
+                        {spec.valueEn}
                       </span>
                     </div>
                   ))}
@@ -194,9 +194,9 @@ export default function ProjectDetailPage() {
                       className="w-full h-auto object-cover max-h-[85vh]"
                     />
                   </div>
-                  {(img.captionEn || img.captionSq) && (
+                  {img.captionEn && (
                     <figcaption className="text-xs font-sans tracking-[0.15em] uppercase text-muted-foreground font-light italic">
-                      {lang === "sq" ? img.captionSq : img.captionEn}
+                      {img.captionEn}
                     </figcaption>
                   )}
                 </figure>
