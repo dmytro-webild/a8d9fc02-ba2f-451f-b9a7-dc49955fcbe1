@@ -240,7 +240,7 @@ export const PROJECTS: Project[] = [
     heroImageAlt: "Lonely cabin stands before the mountains covered with snow",
     gallery: [
       {
-        src: "https://img.b2bpic.net/free-photo/front-view-interior-room-design-concept_23-2148786479.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797174306042-qxansfdk.jpg",
         alt: "Front view of interior room design concept",
         captionEn: "",
         captionSq: "Dhoma e ditës me oxhak betoni dhe pamje nga pylli me borë",
