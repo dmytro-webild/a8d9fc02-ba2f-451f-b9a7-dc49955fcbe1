@@ -271,7 +271,7 @@ export const PROJECTS: Project[] = [
     locationEn: "mitrovice, Kosovo",
     locationSq: "Prizren, Kosovë",
     area: "970 m²",
-    clientEn: "Ministry of Culture / Municipality of Prizren",
+    clientEn: "",
     clientSq: "Ministria e Kulturës / Komuna e Prizrenit",
     photographer: "",
     summaryEn: "A contemporary fitness and wellness space defined by dynamic geometry,bold lighting and contrasting materials.",
