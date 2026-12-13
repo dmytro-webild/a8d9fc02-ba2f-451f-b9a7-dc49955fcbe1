@@ -242,7 +242,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://img.b2bpic.net/free-photo/front-view-interior-room-design-concept_23-2148786479.jpg",
         alt: "Front view of interior room design concept",
-        captionEn: "Living room with board-formed concrete fireplace and snowy forest backdrop",
+        captionEn: "",
         captionSq: "Dhoma e ditës me oxhak betoni dhe pamje nga pylli me borë",
         aspect: "wide"
       },
