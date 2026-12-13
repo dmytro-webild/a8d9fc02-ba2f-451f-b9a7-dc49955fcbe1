@@ -316,7 +316,7 @@ export const PROJECTS: Project[] = [
     area: "450 m2",
     clientEn: "Private",
     clientSq: "Private",
-    photographer: "Arbër Rexha",
+    photographer: "",
     summaryEn: "Bold materials,sculptural forms and timeless elegance",
     summarySq: "Një koleksion mobiljesh monolitike të punuara nga gur bazalti i Kosovës, bronz dhe dru i djegur.",
     descriptionEn: [
