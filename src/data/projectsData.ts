@@ -320,9 +320,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "Bold materials,sculptural forms and timeless elegance",
     summarySq: "Një koleksion mobiljesh monolitike të punuara nga gur bazalti i Kosovës, bronz dhe dru i djegur.",
     descriptionEn: [
-      "Edition 01 represents DISENO STUDIO's exploration of furniture as architectural micro-structures. Each piece is crafted in limited, numbered series by master stonecutters and metalsmiths in Kosovo.",
-      "The collection comprises the Basalt Low Table (carved from a solid block of dark volcanic stone), the Stiffened Ash Lounge Chair (assembled with traditional mortise joints without metal fasteners), and the Cast Bronze Wall Sconce.",
-      "The objects emphasize weight, tactile warmth, and timeless geometric proportions that anchor interior spaces."
+      "The design explores the relationship between spatial openness, material expression and contemporary luxury. Double-height volumes, expressive marble, warm wood finishes and sculptural lighting establish a distinctive architectural identity. The glass-enclosed garage becomes an integral part of the interior, connecting automotive passion with everyday living.",
+      "",
+      ""
     ],
     descriptionSq: [
       "Edicioni 01 përfaqëson hulumtimin e DISENO STUDIO mbi mobiljet si mikro-struktura arkitekonike. Çdo pjesë punohet në seri të limituara me numër nga zejtarët e gurit në Kosovë.",
