@@ -186,7 +186,7 @@ export default function NavbarMinimal() {
               className="mx-auto mt-auto flex w-[var(--container)] flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-[2rem] font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground border-t border-white/10"
             >
               <p>DISENO STUDIO • ARCHITECTURE & INTERIORS</p>
-              <p>Prishtina, Kosovo</p>
+              <p>Hannover, germany</p>
             </motion.div>
           </motion.div>
         )}
