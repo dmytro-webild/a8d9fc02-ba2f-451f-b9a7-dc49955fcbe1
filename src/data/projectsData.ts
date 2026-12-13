@@ -277,9 +277,9 @@ export const PROJECTS: Project[] = [
     summaryEn: "A contemporary fitness and wellness space defined by dynamic geometry,bold lighting and contrasting materials.",
     summarySq: "Intervenim delikat brenda një oborri me gurë të shekullit të 19-të i transformuar në qendër kulturore publike.",
     descriptionEn: [
-      "In the historical heart of Prizren, along the Bistrica riverbed, DISENO STUDIO completed the sensitive restoration and extension of a historic Ottoman-era stone complex.",
-      "Existing river stone masonry was carefully consolidated using traditional lime mortars, while a contemporary minimalist glass and oxidized steel pavilion was inserted into the courtyard to house artistic performances and community lectures.",
-      "The project received national architectural honors for its respectful balance between historical memory and contemporary restraint."
+      "NOX explores the relationship between architecture, movement and human well-being. Inspired by the contrast between strength and tranquility, the design combines bold geometric lighting, industrial aesthetics, warm wood textures and biophilic elements. Each space is thoughtfully designed to stimulate physical performance while promoting mental clarity, creating a cohesive architectural identity that balances energy, functionality and comfort.",
+      "",
+      ""
     ],
     descriptionSq: [
       "Në zemrën historike të Prizrenit, përgjatë shtratit të Bistricës, DISENO STUDIO përfundoi restaurimin delikat dhe zgjerimin e një kompleksi historik gurësh.",
