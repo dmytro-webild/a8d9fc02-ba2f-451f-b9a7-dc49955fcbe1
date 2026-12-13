@@ -77,8 +77,8 @@ export default function ServicesPage() {
         "Detaje Prej Bronzi të Patinuar për Arkitekturë",
         "Montim Me Dru Masiv Pa Vida të Dukshme"
       ],
-      image: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      imageAlt: "minimalist stone furniture coffee table solid basalt sculpted object museum exhibition studio",
+      image: "https://img.b2bpic.net/free-photo/monochromatic-urban-minimal-landscape_23-2151012343.jpg",
+      imageAlt: "Monochromatic urban minimal landscape",
     },
     {
       id: "restoration",
