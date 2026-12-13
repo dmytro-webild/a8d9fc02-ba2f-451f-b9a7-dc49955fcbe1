@@ -17,24 +17,24 @@ export default function HomePage() {
 
   const heroSlides = [
     {
-      image: "photo://minimalist architecture concrete stone exterior rugova valley",
-      alt: "Kulla e Gurit stone residence facade",
+      image: "https://img.b2bpic.net/free-photo/beautiful-scene-road-trip-san-sebastian_23-2149121140.jpg",
+      alt: "Beautiful scene of road trip in san sebastian",
       titleEn: "Permanence, Light & Tactile Essentialism",
       titleSq: "Qëndrueshmëri, Dritë dhe Esencializëm Hapësinor",
       subEn: "Kulla e Gurit Residence • Rugova Mountains",
       subSq: "Residenca Kulla e Gurit • Malet e Rugovës",
     },
     {
-      image: "photo://minimalist penthouse interior living room art gallery monochrome",
-      alt: "Luan Haradinaj Loft interior space",
+      image: "https://img.b2bpic.net/free-photo/art-gallery-with-abstract-paintings_23-2151984818.jpg",
+      alt: "Art gallery with abstract paintings",
       titleEn: "Refined Spatial Tranquility in Central Prishtina",
       titleSq: "Qetësi Hapësinore e Rafinuar në Qendër të Prishtinës",
       subEn: "Atelier Loft • Prishtina",
       subSq: "Atelier Loft • Prishtinë",
     },
     {
-      image: "photo://minimalist blackened wood architecture villa snow mountain timber chalet dusk",
-      alt: "Brezovica Mountain Sanctuary Villa",
+      image: "https://img.b2bpic.net/free-photo/snow-covered-houses_198169-209.jpg",
+      alt: "Snow Covered Houses",
       titleEn: "Monolithic Dwellings Integrated into Mountain Slopes",
       titleSq: "Vendbanime Monolitike të Integruara në Male",
       subEn: "Sanctuary Villa • Brezovica",
