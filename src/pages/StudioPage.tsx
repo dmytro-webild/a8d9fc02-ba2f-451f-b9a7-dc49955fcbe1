@@ -41,7 +41,7 @@ export default function StudioPage() {
       location: "Madrid",
     },
     {
-      year: "2023",
+      year: "2025",
       title: "Essential Living: Spatial Tranquility",
       publisher: "Architectural Digest International",
       location: "Milan",
@@ -51,7 +51,7 @@ export default function StudioPage() {
   const awards = [
     { year: "2025", titleEn: "European Spatial Design Honor", titleSq: "Nderi Evropian i Dizajnit Hapësinor" },
     { year: "2025", titleEn: "Kosovo National Architecture Prize", titleSq: "Çmimi Kombëtar i Arkitekturës së Kosovës" },
-    { year: "2023", titleEn: "Milan Design Week Objects Award", titleSq: "Çmimi i Objekteve në Javën e Dizajnit në Milano" },
+    { year: "2025", titleEn: "Milan Design Week Objects Award", titleSq: "Çmimi i Objekteve në Javën e Dizajnit në Milano" },
   ];
 
   return (
