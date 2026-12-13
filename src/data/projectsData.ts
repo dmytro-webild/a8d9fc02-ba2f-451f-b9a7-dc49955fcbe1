@@ -38,9 +38,9 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    id: "kulla-e-gurit",
-    slug: "kulla-e-gurit",
-    title: "Kulla e Gurit Residence",
+    id: "the-amber-residence",
+    slug: "the-amber-residence",
+    title: "The Amber Residence",
     category: "residential",
     categoryLabelEn: "Residential Architecture",
     categoryLabelSq: "Arkitekturë Banim",
@@ -54,12 +54,12 @@ export const PROJECTS: Project[] = [
     summaryEn: "A monolithic alpine dwelling reinterpreting traditional mountain stone towers through pure minimalist geometry.",
     summarySq: "Një shtëpi alpine monolitike që riinterpreton kullat e tradicionales së gurit përmes gjeometrisë me me minimalizëm të pastër.",
     descriptionEn: [
-      "Nestled into the rugged slope of the Rugova Mountains, Kulla e Gurit stands as an inquiry into permanence and shelter. Drawing inspiration from historical vernacular stone towers (Kulla), the building utilizes hand-chiselled local basalt stone layered over insulated exposed concrete structures.",
+      "Nestled into the rugged slope of the Rugova Mountains, The Amber Residence stands as an inquiry into permanence and shelter. Drawing inspiration from historical vernacular stone towers (Kulla), the building utilizes hand-chiselled local basalt stone layered over insulated exposed concrete structures.",
       "Internal spaces unfold in a continuous spatial sequence centered around a double-height fireplace hearth. Large frameless glass apertures frame panoramic vistas of alpine pine ridges while shielding the interior from harsh winter winds.",
       "Every detail—from the smoked oak joinery to the raw textured plaster—was crafted by local Kosovo artisans working in close dialogue with DISENO STUDIO's architectural draughtsmen."
     ],
     descriptionSq: [
-      "Vendosur në shpatin e thyer të Malit të Rugovës, Kulla e Gurit qëndron si një kërkim mbi qëndrueshmërinë dhe strehën. Duke u frymëzuar nga kullat historike të gurit, ndërtesa përdor gur bazalti lokal të punuar me dorë mbi strukturë betoni të ekspozuar.",
+      "Vendosur në shpatin e thyer të Malit të Rugovës, The Amber Residence qëndron si një kërkim mbi qëndrueshmërinë dhe strehën. Duke u frymëzuar nga kullat historike të gurit, ndërtesa përdor gur bazalti lokal të punuar me dorë mbi strukturë betoni të ekspozuar.",
       "Hapësirat e brendshme zhvillohen në një sekuencë të vazhdueshme hapësinore rreth oxhakut me lartësi të dyfishtë. Dritaret e mëdha pa kornizë kornizojnë pamjet panoramike të kreshtave të pishtave alpine.",
       "Çdo detaj—nga mobiljet me lis të tymosur te suvaja me teksturë me dorë—është punuar nga zejtarë lokalë të Kosovës në dialog të ngushtë me arkitektët e DISENO STUDIO."
     ],
