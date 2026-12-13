@@ -90,7 +90,7 @@ export const PROJECTS: Project[] = [
       {
         src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170911400-dusd300l.jpg",
         alt: "Modern interior design interior",
-        captionEn: "Honed basalt tub with overhead sunlight shadow detail",
+        captionEn: "",
         captionSq: "Vaskë nga gur bazalti me lojë dritë-hije natyrore",
         aspect: "square"
       }
