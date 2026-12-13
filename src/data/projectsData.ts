@@ -88,7 +88,7 @@ export const PROJECTS: Project[] = [
         aspect: "portrait"
       },
       {
-        src: "https://img.b2bpic.net/free-photo/modern-interior-design-interior_23-2151929560.jpg",
+        src: "https://storage.googleapis.com/webild/users/user_3NQ5xXzNq5bFF9NnRMbfjBfPs9j/uploaded-1797170911400-dusd300l.jpg",
         alt: "Modern interior design interior",
         captionEn: "Honed basalt tub with overhead sunlight shadow detail",
         captionSq: "Vaskë nga gur bazalti me lojë dritë-hije natyrore",
