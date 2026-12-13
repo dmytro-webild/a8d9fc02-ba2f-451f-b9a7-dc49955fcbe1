@@ -106,7 +106,7 @@ export const PROJECTS: Project[] = [
   {
     id: "luan-haradinaj-loft",
     slug: "luan-haradinaj-loft",
-    title: "Luan Haradinaj Atelier Loft",
+    title: "Forma Interior",
     category: "interior",
     categoryLabelEn: "Interior Architecture",
     categoryLabelSq: "Arkitekturë Interieri",
@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     clientEn: "Private Art Collector",
     clientSq: "Shtetas Koleksionist Arti",
     photographer: "Arbër Rexha",
-    summaryEn: "A serene urban penthouse in central Prishtina defining spatial essentialism through raw plaster and custom bronze accents.",
+    summaryEn: "A warm,contemporary interior combining travertine textures,natural wood,soft upholstery and sculptural lighting.",
     summarySq: "Një penthouse urban sereni në qendër të Prishtinës që përcakton esencializmin hapësinor përmes suvasë me dorë dhe detajeve prej bronzi.",
     descriptionEn: [
       "Located on the upper stories of a brutalist-era residential complex in central Prishtina, this 320-square-meter penthouse was entirely stripped to its core structure to create an unencumbered gallery-like refuge.",
