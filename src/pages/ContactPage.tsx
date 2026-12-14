@@ -55,7 +55,7 @@ export default function ContactPage() {
                 Prishtina Atelier
               </h2>
               <p className="font-sans text-xs text-muted-foreground leading-relaxed">
-                Located in central Prishtina, our studio houses the design team and physical material library.
+                
               </p>
             </div>
 
