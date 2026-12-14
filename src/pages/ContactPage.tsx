@@ -52,7 +52,7 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-10 border-b lg:border-b-0 lg:border-r border-white/10 pb-12 lg:pb-0 lg:pr-12">
             <div className="space-y-3">
               <h2 className="font-serif text-3xl font-light text-foreground">
-                Prishtina Atelier
+                
               </h2>
               <p className="font-sans text-xs text-muted-foreground leading-relaxed">
                 
