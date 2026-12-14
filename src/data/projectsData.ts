@@ -50,7 +50,7 @@ export const PROJECTS: Project[] = [
     area: "220 m²",
     clientEn: "Private Residence",
     clientSq: "Residencë Private",
-    photographer: "Kosovo Arch Photo",
+    photographer: "",
     summaryEn: "An interior defined by materiality,balance and timeless elegance",
     summarySq: "Një shtëpi alpine monolitike që riinterpreton kullat e tradicionales së gurit përmes gjeometrisë me me minimalizëm të pastër.",
     descriptionEn: [
